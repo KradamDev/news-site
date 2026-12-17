@@ -29,7 +29,7 @@ You need the server. If you double-click `index.html`, the page opens as a `file
 | `index.html` | Front page. Shows the newest edition — lead story, today's news, one block per topic — then the About block. |
 | `archive.html` | Every edition ever published, newest first. |
 | `search.html` | Search every story ever published. |
-| `topics.html` | The five sections, with a line on each and how many stories it has run. |
+| `topics.html` | The five sections, with a line on each and how many stories it has run. The list is drawn from `SECTIONS`; a `noscript` copy carries the names for readers without JavaScript. |
 | `edition.html` | One past edition. It reads `?date=2026-12-18` from the address bar. |
 | `style.css` | Tokens and components from `design.md`: one reading column, hairline rows, both themes. |
 | `script.js` | Loads the JSON files and builds the page, draws the loading skeleton, runs the theme toggle. Also holds the list of topic sections. |
