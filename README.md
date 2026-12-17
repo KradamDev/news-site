@@ -29,6 +29,7 @@ You need the server. If you double-click `index.html`, the page opens as a `file
 | `index.html` | Front page. Shows the newest edition — lead story, today's news, one block per topic — then the About block. |
 | `archive.html` | Every edition ever published, newest first. |
 | `search.html` | Search every story ever published. |
+| `topics.html` | The five sections, with a line on each and how many stories it has run. |
 | `edition.html` | One past edition. It reads `?date=2026-12-18` from the address bar. |
 | `style.css` | Tokens and components from `design.md`: one reading column, hairline rows, both themes. |
 | `script.js` | Loads the JSON files and builds the page, draws the loading skeleton, runs the theme toggle. Also holds the list of topic sections. |
@@ -117,7 +118,7 @@ To publish a day by hand, copy an existing edition file, rename it to the new da
 
 ## 5. Changing the paper
 
-**The name.** It appears in the `<h1 class="site-name">` of the three HTML files and in the `<title>` of each. The past-edition page also sets it in `document.title` from `script.js`.
+**The name.** It appears in the `<span class="brand-name">` of the five HTML files and in the `<title>` of each. The past-edition page also sets it in `document.title` from `script.js`.
 
 **The topics.** Edit the `SECTIONS` list at the top of `script.js`:
 

@@ -32,6 +32,16 @@ const SECTIONS = [
 ];
 
 const INDEX_PATH = "data/index.json";
+
+// One line per topic, shown on topics.html.
+const TOPIC_NOTES = {
+  india: "Government, courts, states and the things that reach your street.",
+  "ai-tech": "AI models, chips, platforms and the policy around them.",
+  sports: "Cricket, hockey, athletics and the rest of Indian sport.",
+  science: "Space, health, climate and research from Indian labs.",
+  startups: "Funding, founders and the companies being built right now.",
+};
+
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
 /* Theme */
@@ -520,6 +530,44 @@ async function initSearch() {
   render();
 }
 
+/* Topics */
+
+function topicRow(section, count) {
+  const item = element("li", "topic-row");
+
+  const name = element("h2", "topic-name");
+  name.append(icon(section.icon), element("span", null, section.label));
+  item.append(name);
+
+  const note = TOPIC_NOTES[section.key];
+  if (note) item.append(element("p", "topic-desc", note));
+
+  item.append(
+    element("p", "topic-count", count ? count + (count === 1 ? " story so far" : " stories so far") : "No stories yet")
+  );
+
+  return item;
+}
+
+async function initTopics() {
+  const list = document.getElementById("topics");
+  if (!list) return;
+
+  let counts = {};
+  try {
+    const file = await loadJSON("data/search.json");
+    const stories = Array.isArray(file.stories) ? file.stories.filter(isSearchEntry) : [];
+    counts = stories.reduce((totals, story) => {
+      totals[story.section] = (totals[story.section] || 0) + 1;
+      return totals;
+    }, {});
+  } catch (error) {
+    counts = {};
+  }
+
+  SECTIONS.forEach((section) => list.append(topicRow(section, counts[section.key] || 0)));
+}
+
 /* Start */
 
 initTheme();
@@ -530,3 +578,4 @@ if (page === "home") initHome();
 else if (page === "archive") initArchive();
 else if (page === "edition") initEdition();
 else if (page === "search") initSearch();
+else if (page === "topics") initTopics();
