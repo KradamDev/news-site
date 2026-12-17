@@ -1,0 +1,134 @@
+# news-site
+
+A daily newspaper on the web. Plain HTML, CSS and JavaScript — no framework, no build step, no `npm install`.
+
+Every day one file is added to `data/editions/` and one line is added to `data/index.json`. The pages read those files and draw themselves. Nothing in the HTML, CSS or JavaScript needs to change from day to day.
+
+Live sections: **Today's News** (the front page), then **India**, **AI & Tech**, **Indian Sport**, **Science** and **Startups**. Past days are kept in the archive.
+
+---
+
+## 1. See it on your computer
+
+Open a terminal in this folder and start a tiny web server:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000> in your browser.
+
+You need the server. If you double-click `index.html`, the page opens as a `file://` address and the browser refuses to load the JSON files, so you get the "could not be loaded" message instead of the news.
+
+## 2. What each file does
+
+| File | What it is |
+| --- | --- |
+| `index.html` | Front page. Shows the newest edition: the lead story, the rest of today's news, then one block per topic. |
+| `archive.html` | Every edition ever published, newest first. |
+| `edition.html` | One past edition. It reads `?date=2026-12-18` from the address bar. |
+| `style.css` | All the styling: black on white, heavy type, hairline grid. |
+| `script.js` | Loads the JSON files and builds the page. Also holds the list of topic sections. |
+| `data/index.json` | The list of edition dates. The site only shows editions that are listed here. |
+| `data/editions/` | One JSON file per day, named after its date. Empty to begin with — the `.gitkeep` file is only there so git keeps the folder. |
+
+## 3. How one edition is stored
+
+Two things are written each day.
+
+**a. The edition file** — `data/editions/2026-12-18.json`:
+
+```json
+{
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-18T07:30:00+05:30",
+  "today": {
+    "lead": {
+      "title": "The one story that matters most today",
+      "summary": "Two or three sentences on why it matters. This is the text under the big headline.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/...",
+      "image": "https://.../photo.jpg",
+      "imageAlt": "What the photo shows"
+    },
+    "stories": [
+      {
+        "title": "Second most important story",
+        "summary": "One or two sentences.",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/...",
+        "publishedAt": "2026-12-18T06:10:00+05:30"
+      }
+    ]
+  },
+  "sections": {
+    "india": [],
+    "ai-tech": [],
+    "sports": [],
+    "science": [],
+    "startups": []
+  }
+}
+```
+
+**b. The date** — added to `data/index.json`, newest first:
+
+```json
+{
+  "editions": ["2026-12-18", "2026-12-17"]
+}
+```
+
+### What each story field means
+
+| Field | Required | Notes |
+| --- | --- | --- |
+| `title` | yes | The headline. Plain text, no HTML. |
+| `url` | yes | Must start with `http://` or `https://`. A story without a working link is skipped by the page. |
+| `summary` | no | Two or three sentences. Skipped if missing. |
+| `source` | no | Publication name, e.g. `The Hindu`. |
+| `publishedAt` | no | ISO 8601 with a timezone. Shown in IST. |
+| `image` | no | Lead story only. Any URL. The page turns it black and white to match the design. |
+| `imageAlt` | no | Describe the photo, for screen readers. Give it whenever you give `image`. |
+
+Section keys are fixed: `india`, `ai-tech`, `sports`, `science`, `startups`. A section that is empty or missing is left off the page entirely — no blank blocks.
+
+## 4. Rules for the daily run
+
+If you automate the daily edition, keep to these and the site stays intact:
+
+1. Write one new file, `data/editions/YYYY-MM-DD.json`, using the schema above.
+2. Add that same date to the front of the `editions` array in `data/index.json`. Keep the older dates.
+3. Never edit `index.html`, `archive.html`, `edition.html`, `style.css` or `script.js`.
+4. Only link to articles that exist, and copy the headline and summary in your own words rather than pasting whole articles.
+5. Set `updatedAt` to the time you wrote the file, in IST (`+05:30`).
+
+To publish a day by hand, copy an existing edition file, rename it to the new date, change the content, and add the date to `index.json`.
+
+## 5. Changing the paper
+
+**The name.** It appears in the `<h1 class="site-name">` of the three HTML files, in the `<title>` of each, and in the footer. Change it in all of them.
+
+**The topics.** Edit the `SECTIONS` list at the top of `script.js`:
+
+```js
+const SECTIONS = [
+  { key: "india", label: "India" },
+  { key: "ai-tech", label: "AI & Tech" },
+];
+```
+
+`key` must match a key under `sections` in the edition files. `label` is what readers see. Also update the footer text in the three HTML files.
+
+**The look.** Everything visual lives in `:root` at the top of `style.css`: `--ink`, `--paper`, `--sans`, `--serif`. Change `--ink` to something like `#111` and the whole page follows.
+
+## 6. Publishing
+
+The site is just files, so any static host works. On Netlify: drag this folder onto the deploy page, or connect this GitHub repo with no build command and `.` as the publish directory. There is no build step to configure and no environment variable to set.
+
+## 7. If something looks wrong
+
+- **"Today's edition could not be loaded"** — you opened the file directly instead of through a server (see step 1), or `data/index.json` is missing, or the newest date in it has no matching file in `data/editions/`.
+- **A date is missing from the archive** — the site reads `data/index.json`, not the folder. Add the date to the list.
+- **A story does not appear** — it has no `url`, or the `url` does not start with `http`. The page skips those on purpose.
+- **Dates look off by one day** — write dates as `YYYY-MM-DD`. The page reads that as a calendar date, not as a time.
