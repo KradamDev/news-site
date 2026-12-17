@@ -33,8 +33,6 @@ const SECTIONS = [
 
 const INDEX_PATH = "data/index.json";
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
-// The archive lists every date, but only reads the newest editions for a headline preview.
-const PREVIEW_LIMIT = 60;
 
 /* Theme */
 
@@ -108,6 +106,15 @@ function formatDate(date) {
   });
 }
 
+function formatShortDate(date) {
+  if (!DATE_PATTERN.test(date || "")) return "";
+  return parseDate(date).toLocaleDateString("en-IN", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+  });
+}
+
 function formatTime(value) {
   const time = new Date(value);
   if (Number.isNaN(time.getTime())) return "";
@@ -172,8 +179,12 @@ function storyTitle(story, className) {
 function storyMeta(story) {
   const meta = element("p", "story-meta");
   if (story.source) meta.append(element("span", null, story.source));
-  const time = story.publishedAt ? formatTime(story.publishedAt) : "";
-  if (time) meta.append(element("span", null, time));
+  const clock = story.publishedAt ? formatTime(story.publishedAt) : "";
+  if (clock) {
+    const time = element("time", null, clock);
+    time.setAttribute("datetime", story.publishedAt);
+    meta.append(time);
+  }
   return meta.childElementCount ? meta : null;
 }
 
@@ -280,10 +291,21 @@ function clearSkeletons() {
 
 /* Rendering */
 
-function showNotice(message) {
+function showNotice(message, retry) {
   clearSkeletons();
   const notice = document.getElementById("notice");
-  notice.textContent = message;
+  notice.replaceChildren(document.createTextNode(message));
+
+  if (typeof retry === "function") {
+    const button = element("button", "button", "Try again");
+    button.type = "button";
+    button.addEventListener("click", () => {
+      notice.hidden = true;
+      retry();
+    });
+    notice.append(button);
+  }
+
   notice.hidden = false;
 }
 
@@ -292,9 +314,11 @@ function renderEdition(edition) {
 
   const dateLabel = formatDate(edition.date);
   const updated = formatTime(edition.updatedAt);
-  document.getElementById("edition-date").textContent = updated
-    ? dateLabel + " · updated " + updated
-    : dateLabel;
+  const dateLine = document.getElementById("edition-date");
+  const dateNode = element("time", null, dateLabel);
+  dateNode.setAttribute("datetime", edition.date);
+  dateLine.replaceChildren(dateNode);
+  if (updated) dateLine.append(document.createTextNode(" · updated " + updated));
 
   const today = edition.today || {};
   const lead = isStory(today.lead) ? today.lead : null;
@@ -319,7 +343,25 @@ function renderEdition(edition) {
   if (!count) showNotice("This edition has no stories yet.");
 }
 
+function readInlineEdition() {
+  const node = document.getElementById("edition-data");
+  if (!node) return null;
+  try {
+    const edition = JSON.parse(node.textContent);
+    return edition && DATE_PATTERN.test(edition.date || "") ? edition : null;
+  } catch (error) {
+    return null;
+  }
+}
+
 async function initHome() {
+  // The front page ships its edition inside the HTML, so it usually renders without a fetch.
+  const inline = readInlineEdition();
+  if (inline) {
+    renderEdition(inline);
+    return;
+  }
+
   showSkeleton();
   try {
     const dates = await loadEditionDates();
@@ -329,41 +371,50 @@ async function initHome() {
     }
     renderEdition(await loadJSON(editionPath(dates[0])));
   } catch (error) {
-    showNotice("Today's edition could not be loaded.");
+    showNotice("Today's edition could not be loaded.", initHome);
     console.error(error);
   }
 }
 
-function archiveRow(date, edition) {
+function archiveRow(date, leadTitle) {
   const item = element("li", "edition-row");
   const link = element("a", "card edition-link");
   link.href = "edition.html?date=" + date;
-  link.append(element("span", "edition-date", formatDate(date)));
-  const lead = edition && edition.today ? edition.today.lead : null;
-  if (isStory(lead)) link.append(element("span", "edition-lead", lead.title));
+  const dateNode = element("time", "edition-date", formatDate(date));
+  dateNode.setAttribute("datetime", date);
+  link.append(dateNode);
+  if (leadTitle) link.append(element("span", "edition-lead", leadTitle));
   item.append(link);
   return item;
+}
+
+async function loadArchive() {
+  try {
+    const summary = await loadJSON("data/archive.json");
+    const entries = Array.isArray(summary.editions) ? summary.editions : [];
+    const usable = entries.filter((entry) => entry && DATE_PATTERN.test(entry.date || ""));
+    if (usable.length) return usable;
+  } catch (error) {
+    // No summary file yet: fall back to the date list below.
+  }
+
+  const dates = await loadEditionDates();
+  return dates.map((date) => ({ date: date, lead: "" }));
 }
 
 async function initArchive() {
   showSkeleton();
   const list = document.getElementById("editions");
   try {
-    const dates = await loadEditionDates();
-    if (!dates.length) {
+    const entries = await loadArchive();
+    if (!entries.length) {
       showNotice("No editions yet.");
       return;
     }
-    const preview = dates.slice(0, PREVIEW_LIMIT);
-    const editions = await Promise.all(
-      preview.map((date) => loadJSON(editionPath(date)).catch(() => null))
-    );
     clearSkeletons();
-    dates.forEach((date, index) =>
-      list.append(archiveRow(date, index < preview.length ? editions[index] : null))
-    );
+    entries.forEach((entry) => list.append(archiveRow(entry.date, entry.lead)));
   } catch (error) {
-    showNotice("The archive could not be loaded.");
+    showNotice("The archive could not be loaded.", initArchive);
     console.error(error);
   }
 }
@@ -379,9 +430,94 @@ async function initEdition() {
     renderEdition(await loadJSON(editionPath(date)));
     document.title = formatDate(date) + " — THE LEAD";
   } catch (error) {
-    showNotice("No edition was published on " + formatDate(date) + ".");
+    showNotice("No edition was published on " + formatDate(date) + ".", initEdition);
     console.error(error);
   }
+}
+
+/* Search */
+
+function sectionLabel(key) {
+  const match = SECTIONS.find((section) => section.key === key);
+  return match ? match.label : "";
+}
+
+function isSearchEntry(entry) {
+  return Boolean(
+    entry &&
+      typeof entry.title === "string" &&
+      entry.title.trim() &&
+      typeof entry.url === "string" &&
+      /^https?:\/\//i.test(entry.url) &&
+      DATE_PATTERN.test(entry.date || "")
+  );
+}
+
+function searchRow(entry) {
+  const row = element("article", "story");
+  row.append(storyTitle({ title: entry.title, url: entry.url }, "story-title"));
+
+  const meta = element("p", "story-meta");
+  const dateNode = element("time", null, formatShortDate(entry.date));
+  dateNode.setAttribute("datetime", entry.date);
+  meta.append(dateNode);
+  if (entry.source) meta.append(element("span", null, entry.source));
+  const label = sectionLabel(entry.section);
+  if (label) meta.append(element("span", null, label));
+  row.append(meta);
+
+  return row;
+}
+
+async function initSearch() {
+  const form = document.getElementById("search-form");
+  const input = document.getElementById("search-input");
+  const list = document.getElementById("search-results");
+  const status = document.getElementById("search-status");
+
+  list.replaceChildren(skeletonCard(), skeletonCard(), skeletonCard());
+
+  let entries = [];
+  try {
+    const file = await loadJSON("data/search.json");
+    entries = Array.isArray(file.stories) ? file.stories.filter(isSearchEntry) : [];
+  } catch (error) {
+    list.replaceChildren();
+    showNotice("Search isn't available yet.", initSearch);
+    console.error(error);
+    return;
+  }
+
+  function render() {
+    const query = input.value.trim().toLowerCase();
+    const matches = query
+      ? entries.filter((entry) =>
+          (entry.title + " " + (entry.source || "") + " " + sectionLabel(entry.section))
+            .toLowerCase()
+            .includes(query)
+        )
+      : entries;
+
+    list.replaceChildren();
+
+    if (!matches.length) {
+      status.textContent = "No stories match that search.";
+      return;
+    }
+
+    status.textContent = query
+      ? matches.length + (matches.length === 1 ? " story matches" : " stories match")
+      : entries.length + (entries.length === 1 ? " story published so far" : " stories published so far");
+
+    matches.slice(0, 50).forEach((entry) => list.append(searchRow(entry)));
+  }
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    render();
+  });
+  input.addEventListener("input", render);
+  render();
 }
 
 /* Start */
@@ -393,3 +529,4 @@ const page = document.body.dataset.page;
 if (page === "home") initHome();
 else if (page === "archive") initArchive();
 else if (page === "edition") initEdition();
+else if (page === "search") initSearch();

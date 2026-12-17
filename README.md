@@ -2,7 +2,9 @@
 
 A daily newspaper on the web. Plain HTML, CSS and JavaScript — no framework, no build step, no `npm install`.
 
-Every day one file is added to `data/editions/` and one line is added to `data/index.json`. The pages read those files and draw themselves. Nothing in the HTML, CSS or JavaScript needs to change from day to day.
+Every day one file is added to `data/editions/` and three index files are updated. The pages read those files and draw themselves. Nothing in the HTML, CSS or JavaScript needs to change from day to day.
+
+The front page is the exception: a small Cloudflare Pages Function puts the newest edition straight into the HTML, so the news is there on first paint instead of arriving after a fetch.
 
 Live sections: **Today's News** (the front page), then **India**, **AI & Tech**, **Indian Sport**, **Science** and **Startups**. Past days are kept in the archive.
 
@@ -26,11 +28,17 @@ You need the server. If you double-click `index.html`, the page opens as a `file
 | --- | --- |
 | `index.html` | Front page. Shows the newest edition — lead story, today's news, one block per topic — then the About block. |
 | `archive.html` | Every edition ever published, newest first. |
+| `search.html` | Search every story ever published. |
 | `edition.html` | One past edition. It reads `?date=2026-12-18` from the address bar. |
 | `style.css` | Tokens and components from `design.md`: one reading column, hairline rows, both themes. |
 | `script.js` | Loads the JSON files and builds the page, draws the loading skeleton, runs the theme toggle. Also holds the list of topic sections. |
 | `data/index.json` | The list of edition dates. The site only shows editions that are listed here. |
 | `data/editions/` | One JSON file per day, named after its date. Empty to begin with — the `.gitkeep` file is only there so git keeps the folder. |
+| `data/archive.json` | One entry per edition: the date and its lead headline. The archive page reads this single file. |
+| `data/search.json` | Every story ever published, for the search page. |
+| `fonts/` | Atkinson Hyperlegible Next, self-hosted as two woff2 files (latin and latin-ext of one variable font). |
+| `functions/index.js` | The Cloudflare Pages Function that injects the newest edition into the front page HTML. |
+| `validate.mjs` | Checks an edition before it is committed. `node validate.mjs data/editions/2026-12-18.json`, or `node validate.mjs --all` for the whole archive. |
 
 ## 3. How one edition is stored
 
@@ -99,11 +107,13 @@ If you automate the daily edition, keep to these and the site stays intact:
 
 1. Write one new file, `data/editions/YYYY-MM-DD.json`, using the schema above.
 2. Add that same date to the front of the `editions` array in `data/index.json`. Keep the older dates.
-3. Never edit `index.html`, `archive.html`, `edition.html`, `style.css` or `script.js`.
-4. Only link to articles that exist, and copy the headline and summary in your own words rather than pasting whole articles.
-5. Set `updatedAt` to the time you wrote the file, in IST (`+05:30`).
+3. Add `{ "date", "lead" }` to the front of `data/archive.json`, and append every story of the day — date, section, title, source, url — to `data/search.json`.
+4. Never edit `index.html`, `archive.html`, `edition.html`, `search.html`, `style.css`, `script.js` or `functions/`.
+5. Only link to articles that exist, and copy the headline and summary in your own words rather than pasting whole articles.
+6. Set `updatedAt` to the time you wrote the file, in IST (`+05:30`).
+7. Run `node validate.mjs data/editions/YYYY-MM-DD.json` and fix what it reports before committing.
 
-To publish a day by hand, copy an existing edition file, rename it to the new date, change the content, and add the date to `index.json`.
+To publish a day by hand, copy an existing edition file, rename it to the new date, change the content, add the date to `index.json`, add the entry to `archive.json`, append its stories to `search.json`, then run the validator.
 
 ## 5. Changing the paper
 
@@ -120,7 +130,7 @@ const SECTIONS = [
 
 `key` must match a key under `sections` in the edition files. `label` is what readers see. Also update the footer text in the three HTML files.
 
-**The look.** The light tokens sit in `:root` and the dark ones in `:root[data-theme="dark"]`, at the top of `style.css`: `--bg`, `--surface`, `--text`, `--muted`, `--line`, `--accent`, plus the spacing (`--s1` to `--s16`) and radius (`--r-sm` to `--r-lg`) scales. Change `--accent` in both blocks and the whole page follows. Type is Atkinson Hyperlegible Next, loaded from Google Fonts in each page's `<head>`.
+**The look.** The light tokens sit in `:root` and the dark ones in `:root[data-theme="dark"]`, at the top of `style.css`: `--bg`, `--surface`, `--text`, `--muted`, `--line`, `--accent`, plus the spacing (`--s1` to `--s16`) and radius (`--r-sm` to `--r-lg`) scales. Change `--accent` in both blocks and the whole page follows. Type is Atkinson Hyperlegible Next, served from `fonts/` in this repo — two woff2 files, no third-party request. `@font-face` with `font-weight: 400 700` covers both weights from one variable file.
 
 **The theme.** The toggle in the header saves the choice in `localStorage` under `lead-theme`. With no saved choice the page follows the operating system's light or dark setting. A small script in the `<head>` applies the theme before the page paints, so there is no flash of the wrong one.
 
@@ -128,11 +138,16 @@ const SECTIONS = [
 
 The site is live on Cloudflare Pages at **https://news-site-coq.pages.dev**, connected to this repo's `main` branch. Every push to `main` builds and publishes in about a minute. There is no build command, no output transformation and no environment variable: Pages serves the files as they are, from the repo root.
 
+`functions/index.js` is picked up by Pages automatically. It answers `/` only: it reads `data/index.json` and the newest edition, then writes the edition into the HTML as a JSON block and sets the page title and description from the lead story. Every other route is a plain static file. If the function ever fails, the page still loads and fetches its data as before — nothing breaks, it just goes back to the skeleton first.
+
 To publish by hand, commit and push. To publish somewhere else, any static host works — on Netlify, drag the folder onto the deploy page or connect this repo with no build command and `.` as the publish directory.
 
 ## 7. If something looks wrong
 
-- **"Today's edition could not be loaded"** — you opened the file directly instead of through a server (see step 1), or `data/index.json` is missing, or the newest date in it has no matching file in `data/editions/`.
+- **"Today's edition could not be loaded"** — you opened the file directly instead of through a server (see step 1), or `data/index.json` is missing, or the newest date in it has no matching file in `data/editions/`. There is a "Try again" button on that message.
+- **The front page shows an older edition** — the Pages Function injects whatever `data/index.json` lists first. Check that file.
+- **Search says it isn't available** — `data/search.json` is missing, or has no `stories` array.
+- **Archive rows show a date but no headline** — `data/archive.json` is missing that date, so the page fell back to the date list.
 - **A date is missing from the archive** — the site reads `data/index.json`, not the folder. Add the date to the list.
 - **A story does not appear** — it has no `url`, or the `url` does not start with `http`. The page skips those on purpose.
 - **Dates look off by one day** — write dates as `YYYY-MM-DD`. The page reads that as a calendar date, not as a time.
