@@ -625,3 +625,22 @@ main > .block:first-of-type {
 .footer-note {
   flex: 1 1 100%;
 }
+
+/* Shown only when JavaScript is off */
+
+.noscript-list {
+  margin-top: var(--s4);
+  padding-left: var(--s4);
+  list-style: disc;
+}
+
+.noscript-list li {
+  margin-top: var(--s2);
+  font-size: var(--fs-body);
+  line-height: 1.5;
+}
+
+.noscript-list span {
+  color: var(--muted);
+  font-size: var(--fs-meta);
+}
