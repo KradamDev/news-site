@@ -24,7 +24,7 @@ You need the server. If you double-click `index.html`, the page opens as a `file
 
 | File | What it is |
 | --- | --- |
-| `index.html` | Front page. Shows the newest edition: the lead story, the rest of today's news, then one block per topic. |
+| `index.html` | Front page. Shows the newest edition — lead story, today's news, one block per topic — then the About block. |
 | `archive.html` | Every edition ever published, newest first. |
 | `edition.html` | One past edition. It reads `?date=2026-12-18` from the address bar. |
 | `style.css` | All the styling: black on white, heavy type, hairline grid. |
@@ -107,7 +107,7 @@ To publish a day by hand, copy an existing edition file, rename it to the new da
 
 ## 5. Changing the paper
 
-**The name.** It appears in the `<h1 class="site-name">` of the three HTML files, in the `<title>` of each, and in the footer. Change it in all of them.
+**The name.** It appears in the `<h1 class="site-name">` of the three HTML files and in the `<title>` of each. The past-edition page also sets it in `document.title` from `script.js`.
 
 **The topics.** Edit the `SECTIONS` list at the top of `script.js`:
 

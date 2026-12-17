@@ -233,7 +233,7 @@ async function initEdition() {
   }
   try {
     renderEdition(await loadJSON(editionPath(date)));
-    document.title = formatDate(date) + " — THE EDITION";
+    document.title = formatDate(date) + " — THE LEAD";
   } catch (error) {
     showNotice("No edition was published on " + formatDate(date) + ".");
     console.error(error);
