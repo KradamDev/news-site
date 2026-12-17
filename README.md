@@ -31,7 +31,6 @@ You need the server. If you double-click `index.html`, the page opens as a `file
 | `script.js` | Loads the JSON files and builds the page. Also holds the list of topic sections. |
 | `data/index.json` | The list of edition dates. The site only shows editions that are listed here. |
 | `data/editions/` | One JSON file per day, named after its date. Empty to begin with — the `.gitkeep` file is only there so git keeps the folder. |
-| `PROMPT.md` | The brief for the scheduled daily run. Paste it into the task that writes the editions. |
 
 ## 3. How one edition is stored
 
