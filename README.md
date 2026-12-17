@@ -31,6 +31,7 @@ You need the server. If you double-click `index.html`, the page opens as a `file
 | `script.js` | Loads the JSON files and builds the page. Also holds the list of topic sections. |
 | `data/index.json` | The list of edition dates. The site only shows editions that are listed here. |
 | `data/editions/` | One JSON file per day, named after its date. Empty to begin with — the `.gitkeep` file is only there so git keeps the folder. |
+| `PROMPT.md` | The brief for the scheduled daily run. Paste it into the task that writes the editions. |
 
 ## 3. How one edition is stored
 
@@ -124,7 +125,9 @@ const SECTIONS = [
 
 ## 6. Publishing
 
-The site is just files, so any static host works. On Netlify: drag this folder onto the deploy page, or connect this GitHub repo with no build command and `.` as the publish directory. There is no build step to configure and no environment variable to set.
+The site is live on Cloudflare Pages at **https://news-site-coq.pages.dev**, connected to this repo's `main` branch. Every push to `main` builds and publishes in about a minute. There is no build command, no output transformation and no environment variable: Pages serves the files as they are, from the repo root.
+
+To publish by hand, commit and push. To publish somewhere else, any static host works — on Netlify, drag the folder onto the deploy page or connect this repo with no build command and `.` as the publish directory.
 
 ## 7. If something looks wrong
 
