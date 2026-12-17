@@ -27,7 +27,7 @@ You need the server. If you double-click `index.html`, the page opens as a `file
 | `index.html` | Front page. Shows the newest edition — lead story, today's news, one block per topic — then the About block. |
 | `archive.html` | Every edition ever published, newest first. |
 | `edition.html` | One past edition. It reads `?date=2026-12-18` from the address bar. |
-| `style.css` | Both themes in one file: flat cards, line icons, skeleton shimmer. |
+| `style.css` | Tokens and components from `design.md`: one reading column, hairline rows, both themes. |
 | `script.js` | Loads the JSON files and builds the page, draws the loading skeleton, runs the theme toggle. Also holds the list of topic sections. |
 | `data/index.json` | The list of edition dates. The site only shows editions that are listed here. |
 | `data/editions/` | One JSON file per day, named after its date. Empty to begin with — the `.gitkeep` file is only there so git keeps the folder. |
@@ -120,7 +120,7 @@ const SECTIONS = [
 
 `key` must match a key under `sections` in the edition files. `label` is what readers see. Also update the footer text in the three HTML files.
 
-**The look.** Both themes live at the top of `style.css`: `:root[data-theme="light"]` and `:root[data-theme="dark"]`. Each sets `--bg`, `--surface`, `--line`, `--text`, `--muted`, `--accent` and the two skeleton greys. Change `--accent` in both blocks and the whole page follows.
+**The look.** The light tokens sit in `:root` and the dark ones in `:root[data-theme="dark"]`, at the top of `style.css`: `--bg`, `--surface`, `--text`, `--muted`, `--line`, `--accent`, plus the spacing (`--s1` to `--s16`) and radius (`--r-sm` to `--r-lg`) scales. Change `--accent` in both blocks and the whole page follows. Type is Atkinson Hyperlegible Next, loaded from Google Fonts in each page's `<head>`.
 
 **The theme.** The toggle in the header saves the choice in `localStorage` under `lead-theme`. With no saved choice the page follows the operating system's light or dark setting. A small script in the `<head>` applies the theme before the page paints, so there is no flash of the wrong one.
 

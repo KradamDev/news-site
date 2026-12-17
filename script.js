@@ -189,7 +189,6 @@ function storyCard(story) {
 function leadCard(story) {
   const card = element("article", "card lead");
   const body = element("div", "lead-body");
-  body.append(element("p", "pill", "Top story"));
   body.append(storyTitle(story, "lead-title"));
   if (story.summary) body.append(element("p", "lead-summary", story.summary));
   const meta = storyMeta(story);
@@ -204,7 +203,6 @@ function leadCard(story) {
     image.loading = "eager";
     figure.append(image);
     card.append(figure);
-    card.classList.add("has-image");
   }
   return card;
 }
@@ -232,22 +230,20 @@ function sectionBlock(section, stories) {
 function skeletonLines() {
   return [
     element("div", "skeleton sk-title"),
-    element("div", "skeleton sk-title sk-short"),
     element("div", "skeleton sk-line"),
     element("div", "skeleton sk-line sk-short"),
   ];
 }
 
 function skeletonCard() {
-  const card = element("div", "card skeleton-card");
-  card.append(element("div", "skeleton sk-pill"), ...skeletonLines());
+  const card = element("div", "skeleton-card");
+  card.append(...skeletonLines());
   return card;
 }
 
 function skeletonLead() {
-  const card = element("div", "card lead skeleton-card");
+  const card = element("div", "skeleton-card");
   card.append(
-    element("div", "skeleton sk-pill"),
     element("div", "skeleton sk-hero"),
     element("div", "skeleton sk-line"),
     element("div", "skeleton sk-line sk-short")
@@ -381,7 +377,7 @@ async function initEdition() {
   }
   try {
     renderEdition(await loadJSON(editionPath(date)));
-    document.title = formatDate(date) + " — The Lead";
+    document.title = formatDate(date) + " — THE LEAD";
   } catch (error) {
     showNotice("No edition was published on " + formatDate(date) + ".");
     console.error(error);
