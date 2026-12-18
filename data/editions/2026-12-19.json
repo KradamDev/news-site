@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T01:00:00+05:30",
+  "updatedAt": "2026-12-19T01:25:00+05:30",
   "today": {
     "lead": {
       "title": "Centre sets up panel to probe Bengal mine blast as toll rises to 42",
@@ -44,6 +44,20 @@
   "sections": {
     "india": [
       {
+        "title": "India and US navies agree to help each other rescue submarines in distress",
+        "summary": "The two navies signed a memorandum of arrangement in Washington on December 17, under the 2025 framework for the India-US defence partnership. Either side can call on the other's rescue assets during a submarine emergency, and the navies will hold annual table-top exercises.",
+        "source": "PIB",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351320&lang=1&reg=3",
+        "publishedAt": "2026-12-18T13:31:00+05:30"
+      },
+      {
+        "title": "Air India flies Delhi-London on fuel made from used cooking oil",
+        "summary": "Flight AI2015, an Airbus A350-900, used fuel made at IndianOil's Panipat refinery by co-processing with 1% used cooking oil. It is India's first international commercial flight on indigenously produced sustainable aviation fuel, which the government says can cut lifecycle emissions by up to 80%.",
+        "source": "PIB",
+        "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2351442&lang=2&reg=48",
+        "publishedAt": "2026-12-18T16:35:00+05:30"
+      },
+      {
         "title": "Supreme Court orders ₹1 lakh recovery from Bihar magistrate over bail defiance",
         "summary": "The court ordered the sum recovered from the salary of sub-divisional judicial magistrate Sandeep Sahil, who kept a man in custody for six days despite an order granting bail, and barred him from criminal work until he is trained.",
         "source": "The Hindu",
@@ -58,6 +72,13 @@
       }
     ],
     "ai-tech": [
+      {
+        "title": "Bombay High Court bars AI platforms from cloning Shreya Ghoshal's voice",
+        "summary": "Justice Kamal Khata's December 17 order restrains VoiceStars, Lalals, ModelsLab, Jammable and Any Voice Lab from using the singer's name, voice and likeness without consent. It orders takedowns, directs intermediaries to identify uploaders, and suspends three domains until the next hearing on March 30, 2027.",
+        "source": "Bar and Bench",
+        "url": "https://www.barandbench.com/news/voice-personal-to-singers-bombay-high-court-restrains-ai-use-of-shreya-ghoshals-voice-image",
+        "publishedAt": "2026-12-18T09:16:00+05:30"
+      },
       {
         "title": "Chip design firms can get up to ₹120 crore each under Semicon 2.0",
         "summary": "IT ministry guidelines for the design pillar offer reimbursement of 9% of net sales for five years, capped at ₹30 crore per application, and equity co-investment alongside venture funds. The overall limit is ₹120 crore for a group of companies.",
@@ -85,6 +106,20 @@
         "summary": "Captain S Subasri and M Kanagavalli scored four goals each as Puducherry won 10-2 in Kolkata on the third day of the 16th Hockey India Senior Women National Championship. Chandigarh beat Andhra Pradesh 5-2.",
         "source": "Hockey India",
         "url": "https://www.hockeyindia.org/news/day-3-results-16th-hockey-india-senior-women-national-championship-2026"
+      },
+      {
+        "title": "Ranaware and Chandra set Khelo India Youth Games records",
+        "summary": "Maharashtra's Virendra Ranaware cleared 2.10 m to break the Khelo India Youth Games high jump record of 2.07 m set in 2022. Madhya Pradesh's Krishna Chandra threw the javelin 79.31 m, past the 2019 mark of 75.40 m.",
+        "source": "Rediff.com",
+        "url": "https://www.rediff.com/sports/report/ranaware-krishna-chandra-set-meet-records-in-kiyg/20261218.htm",
+        "publishedAt": "2026-12-18T19:34:00+05:30"
+      },
+      {
+        "title": "Mumbai Meteors seal semifinal place in Prime Volleyball League",
+        "summary": "Mumbai Meteors beat Goa Guardians 11-15, 15-12, 15-10, 10-15, 15-9 in Ahmedabad, with Amit Gulia named player of the match. Calicut Heroes also won, defeating Kochi Blue Spikers in five sets later on Friday.",
+        "source": "Sportstar",
+        "url": "https://sportstar.thehindu.com/volleyball/pvl-2026-mumbai-meteors-semifinal-qualified-calicut-heroes-kochi-spikers-results-today/article71832422.ece",
+        "publishedAt": "2026-12-18T16:39:00+05:30"
       }
     ],
     "science": [
@@ -100,6 +135,13 @@
         "source": "The Times of India",
         "url": "https://timesofindia.indiatimes.com/city/hyderabad/ccmb-scientists-crack-tbs-armour-bacterial-load-drops-tenfold/articleshow/136857562.cms",
         "publishedAt": "2026-12-18T21:24:00+05:30"
+      },
+      {
+        "title": "Gut microbes of two tribal communities still reflect traditional diets",
+        "summary": "A University of Hyderabad study of 234 adults from six particularly vulnerable tribal groups found traditional microbial patterns in 65 of 79 Chenchu and Savara participants, with the rest showing urban-like profiles that still kept fibre-digesting pathways. The findings were published in BMC Microbiology.",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/hyderabad/uoh-study-finds-traditional-gut-microbes-persist-among-chenchus-savaras/articleshow/136857419.cms",
+        "publishedAt": "2026-12-18T21:17:00+05:30"
       }
     ],
     "startups": [
@@ -121,6 +163,13 @@
         "summary": "The Hyderabad startup, backed by Next Bharat Ventures in its seed round, prices parametric cover using weather data and settles claims automatically. It has issued more than 44,000 policies with Bajaj General Insurance.",
         "source": "Indian Startup Times",
         "url": "https://www.indianstartuptimes.com/news/plutas-ai-raises-rs-12-5-crore-in-seed-funding-round-led-by-next-bharat-ventures/"
+      },
+      {
+        "title": "Aktoria Robotics raises $6 million seed round led by Accel",
+        "summary": "The startup collects real-world training data for robotics companies. Y Combinator, Pioneer Fund, Duke Capital Partners and angel investors joined the round, which will fund more robots, operator stations and hiring, and data collection in more markets.",
+        "source": "ETEntrepreneur",
+        "url": "https://entrepreneur.economictimes.indiatimes.com/news/funding/funding-wrap-creme-castle-solara-sugar-fit-raise-fresh-capital/136843846",
+        "publishedAt": "2026-12-18T13:21:00+05:30"
       }
     ]
   }
