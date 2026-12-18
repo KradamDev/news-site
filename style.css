@@ -403,29 +403,34 @@ main > .block:first-of-type {
 
 .about-body {
   display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
+  flex-direction: column;
   gap: var(--s4);
   margin-top: var(--s4);
 }
 
 .about-figure {
   display: flex;
-  flex: 1 1 18rem;
   align-items: flex-start;
   gap: var(--s3);
 }
 
-.about-avatar {
-  display: grid;
+.about-photo {
   flex: 0 0 auto;
-  place-items: center;
-  width: 44px;
-  height: 44px;
+  width: 88px;
+  height: 88px;
   border-radius: 50%;
-  background: var(--surface);
-  color: var(--muted);
+  object-fit: cover;
+}
+
+.about-body .button {
+  align-self: center;
+}
+
+@media (max-width: 599px) {
+  .about-figure {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
 
 .about-text {

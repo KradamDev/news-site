@@ -38,6 +38,7 @@ You need the server. If you double-click `index.html`, the page opens as a `file
 | `data/archive.json` | One entry per edition: the date and its lead headline. The archive page reads this single file. |
 | `data/search.json` | Every story ever published, for the search page. |
 | `fonts/` | Atkinson Hyperlegible Next, self-hosted as two woff2 files (latin and latin-ext of one variable font). |
+| `images/` | The author photo in the About block, cropped square and compressed to about 10 KB. |
 | `functions/index.js` | The Cloudflare Pages Function that injects the newest edition into the front page HTML. |
 | `validate.mjs` | Checks an edition before it is committed. `node validate.mjs data/editions/2026-12-18.json`, or `node validate.mjs --all` for the whole archive. |
 
