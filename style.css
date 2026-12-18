@@ -111,6 +111,20 @@ a {
   color: inherit;
 }
 
+/* No blue tap flash and no double-tap zoom delay on anything you can tap. */
+a,
+button,
+input,
+summary {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* Stop the long-press preview bubble on a link (iOS, and WebKit based views). */
+a {
+  -webkit-touch-callout: none;
+}
+
 img {
   display: block;
   max-width: 100%;

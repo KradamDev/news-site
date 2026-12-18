@@ -79,6 +79,18 @@ function initTheme() {
   });
 }
 
+/* Mobile */
+
+function initLinkGuards() {
+  // A long press on a link should not open the browser's link menu. Desktop
+  // right-click keeps working, so links can still be copied or opened in a tab.
+  document.addEventListener("contextmenu", (event) => {
+    if (!window.matchMedia("(hover: none)").matches) return;
+    const link = event.target && event.target.closest ? event.target.closest("a") : null;
+    if (link) event.preventDefault();
+  });
+}
+
 /* Data */
 
 function editionPath(date) {
@@ -571,6 +583,7 @@ async function initTopics() {
 /* Start */
 
 initTheme();
+initLinkGuards();
 
 const page = document.body.dataset.page;
 
