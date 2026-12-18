@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T01:00:00+05:30",
+  "today": {
+    "lead": {
+      "title": "Centre sets up panel to probe Bengal mine blast as toll rises to 42",
+      "summary": "The Union Coal Ministry constituted a two-member committee, chaired by former coal secretary Shailesh Kumar Singh, to establish the cause of the December 13 explosion at Eastern Coalfields' Chinakuri colliery. It must report within 15 days. The toll rose to 42 on Friday.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/centre-forms-high-level-panel-to-probe-chinakuri-coal-mine-blast/article71830507.ece",
+      "publishedAt": "2026-12-18T14:51:00+05:30",
+      "image": "https://th-i.thgim.com/public/incoming/r4usxt/article71830519.ece/alternates/LANDSCAPE_1200/PTI12_18_2026_000054B.jpg",
+      "imageAlt": "Prime Minister Narendra Modi, flanked by Home Minister Amit Shah and officials, chairs a review meeting on the Asansol coal mine rescue operations."
+    },
+    "stories": [
+      {
+        "title": "Canada commits $250 billion in FDI to India over 15 years under trade pact",
+        "summary": "Commerce and Industry Minister Piyush Goyal said the investment commitment is written into the India-Canada deal, the largest India has secured, on the model of its EFTA pact. He said India has accepted the 17% tariff rate proposed by the United States.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/india-had-received-fdi-commitment-of-250-billion-from-canada-piyush-goyal/article71830581.ece",
+        "publishedAt": "2026-12-18T15:17:00+05:30"
+      },
+      {
+        "title": "Supreme Court tells Bengal to revisit denial of welfare benefits to SIR-deleted voters",
+        "summary": "The court said social security measures are part of the right to life under Article 21 and asked Solicitor General Tushar Mehta to advise the state government to revisit its policy decisions. The matter will be heard next on January 4.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/west-bengal/supreme-court-asks-bengal-government-to-revisit-policy-on-welfare-benefits-for-voters-deleted-during-sir/article71830678.ece"
+      },
+      {
+        "title": "Government to call Meta over blocking of rival AI agents on WhatsApp",
+        "summary": "IT Minister Ashwini Vaishnaw said the government wants to understand why Meta introduced a restrictive policy that blocks general-purpose AI assistants on WhatsApp. Meta says its business API was not built to distribute such assistants.",
+        "source": "India Today",
+        "url": "https://www.indiatoday.in/technology/news/story/india-to-question-meta-over-whatsapp-blocking-rival-ai-agents-3064260-2026-12-18",
+        "publishedAt": "2026-12-18T17:36:00+05:30"
+      },
+      {
+        "title": "India win first world squash team medal, bronze after semi-final loss to France",
+        "summary": "The fifth-seeded men's team went down 1-2 to France in Cheongju, South Korea, and both losing semi-finalists take bronze. It is India's first medal in the championship's 59-year history, bettering a fifth-place finish in 2024.",
+        "source": "The Indian Express",
+        "url": "https://indianexpress.com/article/sports/india-historic-bronze-world-squash-team-championships-france-semi-11011877/",
+        "publishedAt": "2026-12-18T21:04:00+05:30"
+      }
+    ]
+  },
+  "sections": {
+    "india": [
+      {
+        "title": "Supreme Court orders ₹1 lakh recovery from Bihar magistrate over bail defiance",
+        "summary": "The court ordered the sum recovered from the salary of sub-divisional judicial magistrate Sandeep Sahil, who kept a man in custody for six days despite an order granting bail, and barred him from criminal work until he is trained.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/supreme-court-orders-bihar-magistrate-to-pay-1-lakh-undergo-training-for-jailing-man-in-defiance-of-its-bail-order/article71830822.ece"
+      },
+      {
+        "title": "Fifteen Indian seafarers safe after tanker is hit in Strait of Hormuz",
+        "summary": "Shipping Minister Sarbananda Sonowal said the Singapore-flagged MT Navig8 Prestige JKB was struck by an unidentified projectile on December 17 and all 15 Indians on board were safe. It follows several attacks on vessels in the waterway this month.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/singapore-flagged-oil-tanker-targeted-in-strait-of-hormuz-all-15-indian-seafarers-safe/article71830483.ece",
+        "publishedAt": "2026-12-18T14:33:00+05:30"
+      }
+    ],
+    "ai-tech": [
+      {
+        "title": "Chip design firms can get up to ₹120 crore each under Semicon 2.0",
+        "summary": "IT ministry guidelines for the design pillar offer reimbursement of 9% of net sales for five years, capped at ₹30 crore per application, and equity co-investment alongside venture funds. The overall limit is ₹120 crore for a group of companies.",
+        "source": "The Hindu BusinessLine",
+        "url": "https://www.thehindubusinessline.com/info-tech/govt-announces-up-to-120-cr-fiscal-support-per-indian-chip-design-firm/article71830746.ece",
+        "publishedAt": "2026-12-18T16:15:00+05:30"
+      },
+      {
+        "title": "Claude adds voice support for five more Indian languages",
+        "summary": "Anthropic said voice mode for Tamil, Telugu, Marathi, Kannada and Urdu is in a test phase for all users, joining Bengali, Gujarati, Punjabi, Malayalam and Assamese. It also released beta features for live translation and dictation.",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/technology/tech-news/anthropic-expands-claude-s-voice-support-to-five-more-indian-languages-126121801300_1.html",
+        "publishedAt": "2026-12-18T21:02:00+05:30"
+      }
+    ],
+    "sports": [
+      {
+        "title": "India beat Bangladesh by 55 runs to reach Under-19 Asia Cup final",
+        "summary": "Ira Jadhav made 51 and captain Bhavika Ahire an unbeaten 45 as India posted 141 for four in Dubai. Maitri Maniar took three wickets as Bangladesh were bowled out for 86. India meet Sri Lanka in the final.",
+        "source": "Asian Cricket Council",
+        "url": "https://www.asiancricket.org/news/2026/20774"
+      },
+      {
+        "title": "Puducherry thrash Gujarat 10-2 at senior women's hockey nationals",
+        "summary": "Captain S Subasri and M Kanagavalli scored four goals each as Puducherry won 10-2 in Kolkata on the third day of the 16th Hockey India Senior Women National Championship. Chandigarh beat Andhra Pradesh 5-2.",
+        "source": "Hockey India",
+        "url": "https://www.hockeyindia.org/news/day-3-results-16th-hockey-india-senior-women-national-championship-2026"
+      }
+    ],
+    "science": [
+      {
+        "title": "IISc study shows shock waves rebuild space dust into complex carbon molecules",
+        "summary": "Researchers at the Indian Institute of Science and French universities heated polystyrene grains in a shock tube to about 4,000 Kelvin. They found the dust shatters and then reassembles into aromatic molecules, fullerenes and carbon onions within milliseconds.",
+        "source": "Research Matters",
+        "url": "https://researchmatters.in/news/new-study-shows-how-cosmic-shockwaves-could-transform-space-dust-into-the-building-blocks-of-organic-chemistry"
+      },
+      {
+        "title": "CCMB study finds TB protein that, when removed, cuts bacterial load tenfold",
+        "summary": "Knocking out the CidIVA protein left gaps in the tuberculosis bacterium's protective envelope and lowered bacterial load tenfold in infected mice, the Hyderabad institute found. The study in PLOS Pathogens points to a drug target, not yet a treatment.",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/hyderabad/ccmb-scientists-crack-tbs-armour-bacterial-load-drops-tenfold/articleshow/136857562.cms",
+        "publishedAt": "2026-12-18T21:24:00+05:30"
+      }
+    ],
+    "startups": [
+      {
+        "title": "Logistics startup Prozo raises ₹330 crore in round led by L Catterton",
+        "summary": "The Gurugram-based firm, founded by Ashvini Jakhar, runs more than 70 warehouses and provides fulfilment services to consumer brands. It will use the funds to expand operations. Oister Global also invested in the round.",
+        "source": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/tech/startups/logistics-startup-prozo-raises-rs-330-crore-in-funding-round-led-by-l-catterton/articleshow/136844130.cms",
+        "publishedAt": "2026-12-18T13:35:00+05:30"
+      },
+      {
+        "title": "Sugar.fit raises $17 million in Series B led by Bertelsmann India",
+        "summary": "The Bengaluru metabolic healthcare platform will use the funds for its technology, clinical network and expansion across India. It says it has served more than 170,000 customers since 2021 and holds a large glucose dataset.",
+        "source": "YourStory",
+        "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
+      },
+      {
+        "title": "Plutas.ai raises ₹12.5 crore to expand weather-linked insurance",
+        "summary": "The Hyderabad startup, backed by Next Bharat Ventures in its seed round, prices parametric cover using weather data and settles claims automatically. It has issued more than 44,000 policies with Bajaj General Insurance.",
+        "source": "Indian Startup Times",
+        "url": "https://www.indianstartuptimes.com/news/plutas-ai-raises-rs-12-5-crore-in-seed-funding-round-led-by-next-bharat-ventures/"
+      }
+    ]
+  }
+}

@@ -1,6 +1,118 @@
 {
   "stories": [
     {
+      "date": "2026-12-19",
+      "section": "top",
+      "title": "Centre sets up panel to probe Bengal mine blast as toll rises to 42",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/centre-forms-high-level-panel-to-probe-chinakuri-coal-mine-blast/article71830507.ece"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "top",
+      "title": "Canada commits $250 billion in FDI to India over 15 years under trade pact",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/india-had-received-fdi-commitment-of-250-billion-from-canada-piyush-goyal/article71830581.ece"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "top",
+      "title": "Supreme Court tells Bengal to revisit denial of welfare benefits to SIR-deleted voters",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/supreme-court-asks-bengal-government-to-revisit-policy-on-welfare-benefits-for-voters-deleted-during-sir/article71830678.ece"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "top",
+      "title": "Government to call Meta over blocking of rival AI agents on WhatsApp",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/india-to-question-meta-over-whatsapp-blocking-rival-ai-agents-3064260-2026-12-18"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "top",
+      "title": "India win first world squash team medal, bronze after semi-final loss to France",
+      "source": "The Indian Express",
+      "url": "https://indianexpress.com/article/sports/india-historic-bronze-world-squash-team-championships-france-semi-11011877/"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "india",
+      "title": "Supreme Court orders ₹1 lakh recovery from Bihar magistrate over bail defiance",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/supreme-court-orders-bihar-magistrate-to-pay-1-lakh-undergo-training-for-jailing-man-in-defiance-of-its-bail-order/article71830822.ece"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "india",
+      "title": "Fifteen Indian seafarers safe after tanker is hit in Strait of Hormuz",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/singapore-flagged-oil-tanker-targeted-in-strait-of-hormuz-all-15-indian-seafarers-safe/article71830483.ece"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "ai-tech",
+      "title": "Chip design firms can get up to ₹120 crore each under Semicon 2.0",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/govt-announces-up-to-120-cr-fiscal-support-per-indian-chip-design-firm/article71830746.ece"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "ai-tech",
+      "title": "Claude adds voice support for five more Indian languages",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/technology/tech-news/anthropic-expands-claude-s-voice-support-to-five-more-indian-languages-126121801300_1.html"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "sports",
+      "title": "India beat Bangladesh by 55 runs to reach Under-19 Asia Cup final",
+      "source": "Asian Cricket Council",
+      "url": "https://www.asiancricket.org/news/2026/20774"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "sports",
+      "title": "Puducherry thrash Gujarat 10-2 at senior women's hockey nationals",
+      "source": "Hockey India",
+      "url": "https://www.hockeyindia.org/news/day-3-results-16th-hockey-india-senior-women-national-championship-2026"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "science",
+      "title": "IISc study shows shock waves rebuild space dust into complex carbon molecules",
+      "source": "Research Matters",
+      "url": "https://researchmatters.in/news/new-study-shows-how-cosmic-shockwaves-could-transform-space-dust-into-the-building-blocks-of-organic-chemistry"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "science",
+      "title": "CCMB study finds TB protein that, when removed, cuts bacterial load tenfold",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/ccmb-scientists-crack-tbs-armour-bacterial-load-drops-tenfold/articleshow/136857562.cms"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "startups",
+      "title": "Logistics startup Prozo raises ₹330 crore in round led by L Catterton",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/tech/startups/logistics-startup-prozo-raises-rs-330-crore-in-funding-round-led-by-l-catterton/articleshow/136844130.cms"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "startups",
+      "title": "Sugar.fit raises $17 million in Series B led by Bertelsmann India",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
+    },
+    {
+      "date": "2026-12-19",
+      "section": "startups",
+      "title": "Plutas.ai raises ₹12.5 crore to expand weather-linked insurance",
+      "source": "Indian Startup Times",
+      "url": "https://www.indianstartuptimes.com/news/plutas-ai-raises-rs-12-5-crore-in-seed-funding-round-led-by-next-bharat-ventures/"
+    },
+    {
       "date": "2026-12-18",
       "section": "top",
       "title": "Bengal mine blast toll reaches 33 as Centre orders safety audit of all mines",
