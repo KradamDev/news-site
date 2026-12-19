@@ -1,6 +1,132 @@
 {
   "stories": [
     {
+      "date": "2026-12-20",
+      "section": "top",
+      "title": "RBI minutes show five of six members backed 50 bps repo hike",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "top",
+      "title": "Gill and Kohli hit centuries as India seal ODI series 2-1",
+      "source": "ICC",
+      "url": "https://www.icc-cricket.com/news/gill-kohli-smash-records-to-secure-a-series-win-for-india"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "top",
+      "title": "Child rights panel proposes feeds off by default for users under 18",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "top",
+      "title": "Hormuz disruption added $41 billion to India's energy import bill",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/india-rides-out-historic-hormuz-oil-shock-through-deft-diplomacy-but-pays-41-billion-price/article71834520.ece"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "top",
+      "title": "Bose Institute study overturns 50-year-old model of bacterial gene regulation",
+      "source": "DD News",
+      "url": "https://ddnews.gov.in/en/indian-scientists-challenge-50-year-old-model-of-bacterial-gene-regulation/"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "india",
+      "title": "Chinakuri mine fully flooded, Army divers join search as DNA matching begins",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "india",
+      "title": "Supreme Court bars NHAI from charging full toll on incomplete highways",
+      "source": "Deccan Herald",
+      "url": "https://www.deccanherald.com/india/nhai-cannot-charge-commuters-for-roads-in-disrepair-supreme-court-rules-upholds-80-toll-cut-on-nh-44-4260685"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "india",
+      "title": "Four Jaish associates arrested in Pulwama with AK rifles and grenades",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/four-jem-associates-held-in-jks-pulwama-ak-rifles-four-chinese-hand-grenades-recovered/article71834909.ece"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "ai-tech",
+      "title": "Google launches Gemini Helium for high-volume agentic workloads",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "ai-tech",
+      "title": "Andhra Pradesh rolls out AI platform to turn messages into official tasks",
+      "source": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/19/in-a-first-ap-rolls-out-ai-system-for-delivery-of-smart-governance"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "sports",
+      "title": "Nikhat Zareen to face Preeti Pawar for 54kg national boxing title",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sport/nikhat-punches-her-way-into-the-final/article71835789.ece"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "sports",
+      "title": "Four meet records fall at Khelo India Youth Games athletics",
+      "source": "ThePrint",
+      "url": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "science",
+      "title": "Bankura study finds crystal that could generate power deep inside Saturn",
+      "source": "The Telegraph",
+      "url": "https://www.telegraphindia.com/india/from-bankura-eyes-on-saturns-deep-interior-for-electricity-from-a-pressure-resistant-crystal-prnt/cid/2195081"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "science",
+      "title": "IIT Jodhpur study traces genetic history of Thar Desert communities",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/jaipur/iit-jodhpur-study-decodes-genetic-history-of-thar-desert-communities-finds-links-to-indus-valley-civilisation-west-eurasian-ancestry-and-medieval-migrations-pastoralists-show-stronger-genetic-signals-linked-to-adult-milk-digestion/articleshow/136874132.cms"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "science",
+      "title": "Osmania University develops chemical-free way to keep palm sap fresh six months",
+      "source": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/19/osmania-university-develops-chemical-free-technology-to-keep-neera-fresh-for-six-months"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "startups",
+      "title": "Indian startups raised $340 million this week, 13% less than last week",
+      "source": "Entrackr",
+      "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "startups",
+      "title": "Kello raises $3.71 million seed round led by Peak XV Partners",
+      "source": "Indian Startup News",
+      "url": "https://indianstartupnews.com/funding/kello-raises-371-million-from-peak-xv-kunal-shah-to-expand-its-people-search-engine-globally-12927863"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "startups",
+      "title": "SpaceRelays raises ₹8.58 crore to build laser links between satellites",
+      "source": "Indian Startup News",
+      "url": "https://indianstartupnews.com/funding/spacerelays-raises-rs-858-crore-from-campus-fund-skyroot-founders-to-build-laser-links-for-satellites-12927914"
+    },
+    {
       "date": "2026-12-19",
       "section": "top",
       "title": "Centre sets up panel to probe Bengal mine blast as toll rises to 42",

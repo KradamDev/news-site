@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T01:12:00+05:30",
+  "today": {
+    "lead": {
+      "title": "RBI minutes show five of six members backed 50 bps repo hike",
+      "summary": "The Reserve Bank of India's Monetary Policy Committee raised the repo rate to 6% by a 5-1 vote, with Governor Sanjay Malhotra calling for a firm and forceful response to inflation. External member Nagesh Kumar favoured a smaller 25 basis point increase.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
+      "publishedAt": "2026-12-19T15:20:00+05:30",
+      "image": "https://th-i.thgim.com/public/incoming/4hdl43/article71834685.ece/alternates/LANDSCAPE_1200/20261211415L.jpg",
+      "imageAlt": "Reserve Bank of India Governor Sanjay Malhotra in a file photograph."
+    },
+    "stories": [
+      {
+        "title": "Gill and Kohli hit centuries as India seal ODI series 2-1",
+        "summary": "Shubman Gill made 172 not out and Virat Kohli 107 not out as India chased down 312 to beat Sri Lanka by nine wickets in Ahmedabad. Their unbroken 273-run stand is India's highest for any wicket in an ODI chase.",
+        "source": "ICC",
+        "url": "https://www.icc-cricket.com/news/gill-kohli-smash-records-to-secure-a-series-win-for-india"
+      },
+      {
+        "title": "Child rights panel proposes feeds off by default for users under 18",
+        "summary": "The NCPCR has put draft guidelines for social media, gaming, messaging and AI services used by children out for public comment until January 20, 2027. Accounts would be private by default, with autoplay, algorithmic feeds and recommendation engines switched off.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
+        "publishedAt": "2026-12-19T22:46:00+05:30"
+      },
+      {
+        "title": "Hormuz disruption added $41 billion to India's energy import bill",
+        "summary": "India kept petrol, diesel and cooking gas flowing through the near-closure of the Strait of Hormuz, but paid about $41 billion more for energy between March and November. The oil import bill alone rose $38 billion for the same volume of crude.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/india-rides-out-historic-hormuz-oil-shock-through-deft-diplomacy-but-pays-41-billion-price/article71834520.ece",
+        "publishedAt": "2026-12-19T14:20:00+05:30"
+      },
+      {
+        "title": "Bose Institute study overturns 50-year-old model of bacterial gene regulation",
+        "summary": "Researchers at the Bose Institute, with Rutgers University, found that the sigma factor stays attached to RNA polymerase throughout transcription in Bacillus subtilis, contrary to a model drawn from E. coli. The study appears in PNAS.",
+        "source": "DD News",
+        "url": "https://ddnews.gov.in/en/indian-scientists-challenge-50-year-old-model-of-bacterial-gene-regulation/"
+      }
+    ]
+  },
+  "sections": {
+    "india": [
+      {
+        "title": "Chinakuri mine fully flooded, Army divers join search as DNA matching begins",
+        "summary": "Eight of the 42 bodies located after the December 13 blast are still underground, and 19 miners are feared trapped. The West Bengal chief minister said DNA matching of 23 bodies with samples from 62 relatives starts on Sunday.",
+        "source": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html",
+        "publishedAt": "2026-12-19T22:34:00+05:30"
+      },
+      {
+        "title": "Supreme Court bars NHAI from charging full toll on incomplete highways",
+        "summary": "The court upheld a Jammu and Kashmir High Court order cutting toll at two NH-44 plazas to 20% until the Lakhanpur-Udhampur stretch is fully operational. It held that toll is a fee and must match the quality of road actually provided.",
+        "source": "Deccan Herald",
+        "url": "https://www.deccanherald.com/india/nhai-cannot-charge-commuters-for-roads-in-disrepair-supreme-court-rules-upholds-80-toll-cut-on-nh-44-4260685",
+        "publishedAt": "2026-12-19T18:51:00+05:30"
+      },
+      {
+        "title": "Four Jaish associates arrested in Pulwama with AK rifles and grenades",
+        "summary": "Jammu and Kashmir Police said the four, including a woman, were in touch with Pakistan-based handlers over social media and had been tasked to carry out strikes. Two AK-47 rifles, two pistols and four Chinese hand grenades were recovered.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/news/national/four-jem-associates-held-in-jks-pulwama-ak-rifles-four-chinese-hand-grenades-recovered/article71834909.ece",
+        "publishedAt": "2026-12-19T21:34:00+05:30"
+      }
+    ],
+    "ai-tech": [
+      {
+        "title": "Google launches Gemini Helium for high-volume agentic workloads",
+        "summary": "Google says the new model targets high-frequency tool calls and agentic tasks, and uses over 40% fewer output tokens than Gemini Hydrogen at a similar intelligence score. It is rolling out in the Gemini app, AI Mode in Search and the API.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece",
+        "publishedAt": "2026-12-19T12:13:00+05:30"
+      },
+      {
+        "title": "Andhra Pradesh rolls out AI platform to turn messages into official tasks",
+        "summary": "The state launched SHIGRA, which uses AI agents to convert WhatsApp messages, voice notes and field photos into assigned government tasks with deadlines and automatic escalation. Officials said it was built in-house on state GPU infrastructure in 15 days.",
+        "source": "The New Indian Express",
+        "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/19/in-a-first-ap-rolls-out-ai-system-for-delivery-of-smart-governance",
+        "publishedAt": "2026-12-19T02:51:00+05:30"
+      }
+    ],
+    "sports": [
+      {
+        "title": "Nikhat Zareen to face Preeti Pawar for 54kg national boxing title",
+        "summary": "Both won their semifinals 5-0 at the National women's boxing championships in Chhatrapati Sambhajinagar, with Nikhat Zareen beating Hetal Dama and Olympian Preeti Pawar getting past Aikon Mili. Nikhat has moved up to 54kg.",
+        "source": "The Hindu",
+        "url": "https://www.thehindu.com/sport/nikhat-punches-her-way-into-the-final/article71835789.ece",
+        "publishedAt": "2026-12-19T22:47:00+05:30"
+      },
+      {
+        "title": "Four meet records fall at Khelo India Youth Games athletics",
+        "summary": "Telangana's Lodenga Ramu and Punjab's Sehnoor Bawa broke the 400m meet records, while Rajasthan's Ansh improved the hammer throw mark and Gujarat's Thakor Kinjal Bhema Bhai the women's long jump. West Bengal will meet Punjab in the men's football final.",
+        "source": "ThePrint",
+        "url": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/",
+        "publishedAt": "2026-12-19T19:46:00+05:30"
+      }
+    ],
+    "science": [
+      {
+        "title": "Bankura study finds crystal that could generate power deep inside Saturn",
+        "summary": "Supercomputer simulations by physicists at Bankura University and collaborators suggest zirconium zinc nitride keeps its piezoelectric property up to 100 gigapascals, far beyond where known materials fail. The work is published in Physical Review B.",
+        "source": "The Telegraph",
+        "url": "https://www.telegraphindia.com/india/from-bankura-eyes-on-saturns-deep-interior-for-electricity-from-a-pressure-resistant-crystal-prnt/cid/2195081",
+        "publishedAt": "2026-12-19T07:43:00+05:30"
+      },
+      {
+        "title": "IIT Jodhpur study traces genetic history of Thar Desert communities",
+        "summary": "Researchers found distinct ancestry patterns among potters, weavers, pastoralists and other occupational groups in western Rajasthan, including links to populations associated with the Indus Valley Civilisation and later West Eurasian migration. Pastoral groups showed stronger genetic signals for digesting milk as adults.",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/jaipur/iit-jodhpur-study-decodes-genetic-history-of-thar-desert-communities-finds-links-to-indus-valley-civilisation-west-eurasian-ancestry-and-medieval-migrations-pastoralists-show-stronger-genetic-signals-linked-to-adult-milk-digestion/articleshow/136874132.cms",
+        "publishedAt": "2026-12-19T16:01:00+05:30"
+      },
+      {
+        "title": "Osmania University develops chemical-free way to keep palm sap fresh six months",
+        "summary": "A team led by Dr Chand Pasha at Nizam College combined bacteriocin, an antimicrobial protein, with specialised pasteurisation to stop yeast growth and fermentation without additives such as sodium benzoate. The university has patented the process.",
+        "source": "The New Indian Express",
+        "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/19/osmania-university-develops-chemical-free-technology-to-keep-neera-fresh-for-six-months",
+        "publishedAt": "2026-12-19T03:19:00+05:30"
+      }
+    ],
+    "startups": [
+      {
+        "title": "Indian startups raised $340 million this week, 13% less than last week",
+        "summary": "Entrackr counted 28 startups raising $340 million in the week to December 19, against $390.47 million a week earlier. Growth-stage deals brought in $237.3 million, led by Skillmatics, Constl and Prozo.",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593",
+        "publishedAt": "2026-12-19T12:56:00+05:30"
+      },
+      {
+        "title": "Kello raises $3.71 million seed round led by Peak XV Partners",
+        "summary": "The Bengaluru startup, founded in 2025, runs an AI people search engine it says covers more than 850 million professionals. It will use the $3.71 million, about ₹33 crore, to expand globally and develop the product.",
+        "source": "Indian Startup News",
+        "url": "https://indianstartupnews.com/funding/kello-raises-371-million-from-peak-xv-kunal-shah-to-expand-its-people-search-engine-globally-12927863",
+        "publishedAt": "2026-12-19T18:49:00+05:30"
+      },
+      {
+        "title": "SpaceRelays raises ₹8.58 crore to build laser links between satellites",
+        "summary": "The Bengaluru spacetech startup raised a pre-seed round led by Campus Fund, with satellite maker Dhruva Space and Skyroot Aerospace's co-founders taking part. It is developing chip-scale optical terminals for satellites in low Earth orbit.",
+        "source": "Indian Startup News",
+        "url": "https://indianstartupnews.com/funding/spacerelays-raises-rs-858-crore-from-campus-fund-skyroot-founders-to-build-laser-links-for-satellites-12927914",
+        "publishedAt": "2026-12-19T18:35:00+05:30"
+      }
+    ]
+  }
+}
