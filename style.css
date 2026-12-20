@@ -400,6 +400,7 @@ main > .block:first-of-type .block-head {
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  align-items: start;
   gap: var(--s4);
   padding-top: var(--s6);
 }

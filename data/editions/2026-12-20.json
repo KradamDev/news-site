@@ -16,7 +16,9 @@
         "title": "Gill and Kohli hit centuries as India seal ODI series 2-1",
         "summary": "Shubman Gill made 172 not out and Virat Kohli 107 not out as India chased down 312 to beat Sri Lanka by nine wickets in Ahmedabad. Their unbroken 273-run stand is India's highest for any wicket in an ODI chase.",
         "source": "ICC",
-        "url": "https://www.icc-cricket.com/news/gill-kohli-smash-records-to-secure-a-series-win-for-india"
+        "url": "https://www.icc-cricket.com/news/gill-kohli-smash-records-to-secure-a-series-win-for-india",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pollock_to_Hussey.jpg/960px-Pollock_to_Hussey.jpg",
+        "imageCredit": "Wikimedia Commons"
       },
       {
         "title": "Child rights panel proposes feeds off by default for users under 18",
@@ -38,7 +40,9 @@
         "title": "Bose Institute study overturns 50-year-old model of bacterial gene regulation",
         "summary": "Researchers at the Bose Institute, with Rutgers University, found that the sigma factor stays attached to RNA polymerase throughout transcription in Bacillus subtilis, contrary to a model drawn from E. coli. The study appears in PNAS.",
         "source": "DD News",
-        "url": "https://ddnews.gov.in/en/indian-scientists-challenge-50-year-old-model-of-bacterial-gene-regulation/"
+        "url": "https://ddnews.gov.in/en/indian-scientists-challenge-50-year-old-model-of-bacterial-gene-regulation/",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp.png",
+        "imageCredit": "Wikimedia Commons"
       }
     ]
   },
@@ -49,14 +53,18 @@
         "summary": "Eight of the 42 bodies located after the December 13 blast are still underground, and 19 miners are feared trapped. The West Bengal chief minister said DNA matching of 23 bodies with samples from 62 relatives starts on Sunday.",
         "source": "Hindustan Times",
         "url": "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html",
-        "publishedAt": "2026-12-19T22:34:00+05:30"
+        "publishedAt": "2026-12-19T22:34:00+05:30",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg",
+        "imageCredit": "Wikimedia Commons"
       },
       {
         "title": "Supreme Court bars NHAI from charging full toll on incomplete highways",
         "summary": "The court upheld a Jammu and Kashmir High Court order cutting toll at two NH-44 plazas to 20% until the Lakhanpur-Udhampur stretch is fully operational. It held that toll is a fee and must match the quality of road actually provided.",
         "source": "Deccan Herald",
         "url": "https://www.deccanherald.com/india/nhai-cannot-charge-commuters-for-roads-in-disrepair-supreme-court-rules-upholds-80-toll-cut-on-nh-44-4260685",
-        "publishedAt": "2026-12-19T18:51:00+05:30"
+        "publishedAt": "2026-12-19T18:51:00+05:30",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg",
+        "imageCredit": "Wikimedia Commons"
       },
       {
         "title": "Four Jaish associates arrested in Pulwama with AK rifles and grenades",
@@ -81,7 +89,9 @@
         "summary": "The state launched SHIGRA, which uses AI agents to convert WhatsApp messages, voice notes and field photos into assigned government tasks with deadlines and automatic escalation. Officials said it was built in-house on state GPU infrastructure in 15 days.",
         "source": "The New Indian Express",
         "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/19/in-a-first-ap-rolls-out-ai-system-for-delivery-of-smart-governance",
-        "publishedAt": "2026-12-19T02:51:00+05:30"
+        "publishedAt": "2026-12-19T02:51:00+05:30",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/960px-Tirumala_090615.jpg",
+        "imageCredit": "Wikimedia Commons"
       }
     ],
     "sports": [
@@ -91,14 +101,17 @@
         "source": "The Hindu",
         "url": "https://www.thehindu.com/sport/nikhat-punches-her-way-into-the-final/article71835789.ece",
         "publishedAt": "2026-12-19T22:47:00+05:30",
-        "image": "https://www.thehindu.com/theme/images/og-image.png"
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nikhatzareen_Cropped.jpg/960px-Nikhatzareen_Cropped.jpg",
+        "imageCredit": "Wikimedia Commons"
       },
       {
         "title": "Four meet records fall at Khelo India Youth Games athletics",
         "summary": "Telangana's Lodenga Ramu and Punjab's Sehnoor Bawa broke the 400m meet records, while Rajasthan's Ansh improved the hammer throw mark and Gujarat's Thakor Kinjal Bhema Bhai the women's long jump. West Bengal will meet Punjab in the men's football final.",
         "source": "ThePrint",
         "url": "https://theprint.in/sport/four-meet-records-fall-in-athletics-on-action-packed-day-at-khelo-india-youth-games/3131420/",
-        "publishedAt": "2026-12-19T19:46:00+05:30"
+        "publishedAt": "2026-12-19T19:46:00+05:30",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pollock_to_Hussey.jpg/960px-Pollock_to_Hussey.jpg",
+        "imageCredit": "Wikimedia Commons"
       }
     ],
     "science": [
@@ -107,21 +120,27 @@
         "summary": "Supercomputer simulations by physicists at Bankura University and collaborators suggest zirconium zinc nitride keeps its piezoelectric property up to 100 gigapascals, far beyond where known materials fail. The work is published in Physical Review B.",
         "source": "The Telegraph",
         "url": "https://www.telegraphindia.com/india/from-bankura-eyes-on-saturns-deep-interior-for-electricity-from-a-pressure-resistant-crystal-prnt/cid/2195081",
-        "publishedAt": "2026-12-19T07:43:00+05:30"
+        "publishedAt": "2026-12-19T07:43:00+05:30",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp.png",
+        "imageCredit": "Wikimedia Commons"
       },
       {
         "title": "IIT Jodhpur study traces genetic history of Thar Desert communities",
         "summary": "Researchers found distinct ancestry patterns among potters, weavers, pastoralists and other occupational groups in western Rajasthan, including links to populations associated with the Indus Valley Civilisation and later West Eurasian migration. Pastoral groups showed stronger genetic signals for digesting milk as adults.",
         "source": "The Times of India",
         "url": "https://timesofindia.indiatimes.com/city/jaipur/iit-jodhpur-study-decodes-genetic-history-of-thar-desert-communities-finds-links-to-indus-valley-civilisation-west-eurasian-ancestry-and-medieval-migrations-pastoralists-show-stronger-genetic-signals-linked-to-adult-milk-digestion/articleshow/136874132.cms",
-        "publishedAt": "2026-12-19T16:01:00+05:30"
+        "publishedAt": "2026-12-19T16:01:00+05:30",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/IIT_Jodhpur.jpg",
+        "imageCredit": "Wikimedia Commons"
       },
       {
         "title": "Osmania University develops chemical-free way to keep palm sap fresh six months",
         "summary": "A team led by Dr Chand Pasha at Nizam College combined bacteriocin, an antimicrobial protein, with specialised pasteurisation to stop yeast growth and fermentation without additives such as sodium benzoate. The university has patented the process.",
         "source": "The New Indian Express",
         "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/19/osmania-university-develops-chemical-free-technology-to-keep-neera-fresh-for-six-months",
-        "publishedAt": "2026-12-19T03:19:00+05:30"
+        "publishedAt": "2026-12-19T03:19:00+05:30",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp.png",
+        "imageCredit": "Wikimedia Commons"
       }
     ],
     "startups": [
@@ -130,21 +149,27 @@
         "summary": "Entrackr counted 28 startups raising $340 million in the week to December 19, against $390.47 million a week earlier. Growth-stage deals brought in $237.3 million, led by Skillmatics, Constl and Prozo.",
         "source": "Entrackr",
         "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593",
-        "publishedAt": "2026-12-19T12:56:00+05:30"
+        "publishedAt": "2026-12-19T12:56:00+05:30",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/UB_City_towers%2C_Bangalore_%282025%29.jpg/960px-UB_City_towers%2C_Bangalore_%282025%29.jpg",
+        "imageCredit": "Wikimedia Commons"
       },
       {
         "title": "Kello raises $3.71 million seed round led by Peak XV Partners",
         "summary": "The Bengaluru startup, founded in 2025, runs an AI people search engine it says covers more than 850 million professionals. It will use the $3.71 million, about ₹33 crore, to expand globally and develop the product.",
         "source": "Indian Startup News",
         "url": "https://indianstartupnews.com/funding/kello-raises-371-million-from-peak-xv-kunal-shah-to-expand-its-people-search-engine-globally-12927863",
-        "publishedAt": "2026-12-19T18:49:00+05:30"
+        "publishedAt": "2026-12-19T18:49:00+05:30",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/UB_City_towers%2C_Bangalore_%282025%29.jpg/960px-UB_City_towers%2C_Bangalore_%282025%29.jpg",
+        "imageCredit": "Wikimedia Commons"
       },
       {
         "title": "SpaceRelays raises ₹8.58 crore to build laser links between satellites",
         "summary": "The Bengaluru spacetech startup raised a pre-seed round led by Campus Fund, with satellite maker Dhruva Space and Skyroot Aerospace's co-founders taking part. It is developing chip-scale optical terminals for satellites in low Earth orbit.",
         "source": "Indian Startup News",
         "url": "https://indianstartupnews.com/funding/spacerelays-raises-rs-858-crore-from-campus-fund-skyroot-founders-to-build-laser-links-for-satellites-12927914",
-        "publishedAt": "2026-12-19T18:35:00+05:30"
+        "publishedAt": "2026-12-19T18:35:00+05:30",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/UB_City_towers%2C_Bangalore_%282025%29.jpg/960px-UB_City_towers%2C_Bangalore_%282025%29.jpg",
+        "imageCredit": "Wikimedia Commons"
       }
     ]
   }
