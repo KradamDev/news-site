@@ -20,8 +20,7 @@
 (function () {
   var saved = null;
   try { saved = localStorage.getItem("lead-theme"); } catch (error) { saved = null; }
-  var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-  var theme = saved === "light" || saved === "dark" ? saved : (prefersDark ? "dark" : "light");
+  var theme = saved === "light" || saved === "dark" ? saved : "dark";
   document.documentElement.dataset.theme = theme;
   var meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute("content", theme === "dark" ? "#121417" : "#FFFFFF");

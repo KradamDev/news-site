@@ -26,12 +26,12 @@ You need the server. If you double-click `index.html`, the page opens as a `file
 
 | File | What it is |
 | --- | --- |
-| `index.html` | Front page. Shows the newest edition — lead story, today's news, one block per topic — then the About block. |
+| `index.html` | Front page: the lead story as a hero, a three-up row, then wide rows under each topic, then About. |
 | `archive.html` | Every edition ever published, newest first. |
 | `search.html` | Search every story ever published. |
 | `topics.html` | The five sections, with a line on each and how many stories it has run. The list is drawn from `SECTIONS`; a `noscript` copy carries the names for readers without JavaScript. |
 | `edition.html` | One past edition. It reads `?date=2026-12-18` from the address bar. |
-| `style.css` | Tokens and components from `design.md`: one reading column, hairline rows, both themes. |
+| `style.css` | Dark, image-led layout: hero, three-up cards, wide rows. A light theme is one attribute away. |
 | `script.js` | Loads the JSON files and builds the page, draws the loading skeleton, runs the theme toggle. Also holds the list of topic sections. |
 | `data/index.json` | The list of edition dates. The site only shows editions that are listed here. |
 | `data/editions/` | One JSON file per day, named after its date. Empty to begin with — the `.gitkeep` file is only there so git keeps the folder. |
@@ -67,7 +67,8 @@ Two things are written each day.
         "summary": "One or two sentences.",
         "source": "Reuters",
         "url": "https://www.reuters.com/...",
-        "publishedAt": "2026-12-18T06:10:00+05:30"
+        "publishedAt": "2026-12-18T06:10:00+05:30",
+        "image": "https://.../photo.jpg"
       }
     ]
   },
@@ -98,7 +99,7 @@ Two things are written each day.
 | `summary` | no | Two or three sentences. Skipped if missing. |
 | `source` | no | Publication name, e.g. `The Hindu`. |
 | `publishedAt` | no | ISO 8601 with a timezone. Shown in IST. |
-| `image` | no | Lead story only. Any URL. The page turns it black and white to match the design. |
+| `image` | no | Any story, not just the lead. A direct URL from the article page. The page shows it as a thumbnail in the 16:9 frame, and leaves the frame out entirely when there is none. |
 | `imageAlt` | no | Describe the photo, for screen readers. Give it whenever you give `image`. |
 
 Section keys are fixed: `india`, `ai-tech`, `sports`, `science`, `startups`. A section that is empty or missing is left off the page entirely — no blank blocks.

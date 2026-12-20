@@ -188,8 +188,8 @@ function usableStories(list) {
   return Array.isArray(list) ? list.filter(isStory) : [];
 }
 
-function storyTitle(story, className) {
-  const heading = element("h3", className);
+function storyTitle(story, className, tag) {
+  const heading = element(tag || "h3", className);
   const link = element("a", null, story.title);
   link.href = story.url;
   link.target = "_blank";
@@ -210,39 +210,85 @@ function storyMeta(story) {
   return meta.childElementCount ? meta : null;
 }
 
-function storyCard(story) {
-  const card = element("article", "card story");
-  card.append(storyTitle(story, "story-title"));
-  if (story.summary) card.append(element("p", "story-summary", story.summary));
-  const meta = storyMeta(story);
-  if (meta) card.append(meta);
-  return card;
+function thumb(story) {
+  const src =
+    typeof story.image === "string" && /^https?:\/\//i.test(story.image) ? story.image : "";
+  if (!src) return null;
+
+  const link = element("a", "thumb");
+  link.href = story.url;
+  link.tabIndex = -1;
+  link.setAttribute("aria-hidden", "true");
+
+  const image = element("img");
+  image.src = src;
+  image.alt = "";
+  image.loading = "lazy";
+  image.decoding = "async";
+  link.append(image);
+
+  return link;
 }
 
-function leadCard(story) {
-  const card = element("article", "card lead");
-  const body = element("div", "lead-body");
-  body.append(storyTitle(story, "lead-title"));
-  if (story.summary) body.append(element("p", "lead-summary", story.summary));
+function heroCard(story) {
+  const article = element("article", "hero");
+  const picture = thumb(story);
+  if (picture) article.append(picture);
+
+  const body = element("div", "hero-body");
+  body.append(storyTitle(story, "hero-title", "h2"));
+  if (story.summary) body.append(element("p", "hero-summary", story.summary));
   const meta = storyMeta(story);
   if (meta) body.append(meta);
-  card.append(body);
 
-  if (typeof story.image === "string" && /^https?:\/\//i.test(story.image)) {
-    const figure = element("figure", "lead-figure");
-    const image = element("img");
-    image.src = story.image;
-    image.alt = story.imageAlt || "";
-    image.loading = "eager";
-    figure.append(image);
-    card.append(figure);
-  }
-  return card;
+  article.append(body);
+  return article;
+}
+
+function cardStory(story) {
+  const article = element("article", "card-story");
+  const picture = thumb(story);
+  if (picture) article.append(picture);
+
+  const body = element("div", "card-body");
+  body.append(storyTitle(story, "card-title", "h3"));
+  const meta = storyMeta(story);
+  if (meta) body.append(meta);
+
+  article.append(body);
+  return article;
+}
+
+function wideStory(story) {
+  const article = element("article", "wide");
+  const picture = thumb(story);
+  if (picture) article.append(picture);
+
+  const body = element("div", "wide-body");
+  body.append(storyTitle(story, "wide-title", "h3"));
+  if (story.summary) body.append(element("p", "wide-summary", story.summary));
+  const meta = storyMeta(story);
+  if (meta) body.append(meta);
+
+  article.append(body);
+  return article;
+}
+
+function cardsGrid(stories) {
+  const grid = element("div", "cards");
+  stories.forEach((story) => grid.append(cardStory(story)));
+  return grid;
+}
+
+function widesList(stories) {
+  const list = element("div", "wides");
+  stories.forEach((story) => list.append(wideStory(story)));
+  return list;
 }
 
 function sectionBlock(section, stories) {
   const block = element("section", "block");
-  const head = element("div", "block-head");
+  const head = element("div", "block-head section-head");
   const title = element("h2", "block-title");
   title.append(icon(section.icon), element("span", null, section.label));
 
@@ -250,43 +296,43 @@ function sectionBlock(section, stories) {
   head.append(
     element("span", "block-meta", stories.length + (stories.length === 1 ? " story" : " stories"))
   );
+  block.append(head);
 
-  const grid = element("div", "grid");
-  stories.forEach((story) => grid.append(storyCard(story)));
+  block.append(cardsGrid(stories.slice(0, 3)));
+  if (stories.length > 3) block.append(widesList(stories.slice(3)));
 
-  block.append(head, grid);
   return block;
 }
 
 /* Skeleton loading */
 
-function skeletonLines() {
-  return [
-    element("div", "skeleton sk-title"),
-    element("div", "skeleton sk-line"),
-    element("div", "skeleton sk-line sk-short"),
-  ];
-}
-
 function skeletonCard() {
-  const card = element("div", "skeleton-card");
-  card.append(...skeletonLines());
+  const card = element("div", "card-story skeleton-card");
+
+  const body = element("div", "card-body");
+  body.append(element("div", "skeleton sk-title"), element("div", "skeleton sk-line sk-short"));
+  card.append(body);
+
   return card;
 }
 
-function skeletonLead() {
-  const card = element("div", "skeleton-card");
-  card.append(
+function skeletonHero() {
+  const card = element("div", "hero skeleton-card");
+
+  const body = element("div", "hero-body");
+  body.append(
     element("div", "skeleton sk-hero"),
     element("div", "skeleton sk-line"),
     element("div", "skeleton sk-line sk-short")
   );
+  card.append(body);
+
   return card;
 }
 
 function skeletonRow() {
   const row = element("li", "edition-row");
-  const card = element("div", "card skeleton-card");
+  const card = element("div", "skeleton-card");
   card.append(element("div", "skeleton sk-date"), element("div", "skeleton sk-title sk-short"));
   row.append(card);
   return row;
@@ -298,8 +344,14 @@ function showSkeleton() {
   const list = document.getElementById("editions");
   const date = document.getElementById("edition-date");
 
-  if (lead) lead.replaceChildren(skeletonLead());
-  if (stories) stories.replaceChildren(skeletonCard(), skeletonCard(), skeletonCard());
+  if (lead) lead.replaceChildren(skeletonHero());
+
+  if (stories) {
+    const grid = element("div", "cards");
+    grid.append(skeletonCard(), skeletonCard(), skeletonCard());
+    stories.replaceChildren(grid);
+  }
+
   if (list) list.replaceChildren(skeletonRow(), skeletonRow(), skeletonRow(), skeletonRow());
   if (date) date.replaceChildren(element("span", "skeleton sk-date"));
 }
@@ -346,10 +398,12 @@ function renderEdition(edition) {
   const lead = isStory(today.lead) ? today.lead : null;
   const topStories = usableStories(today.stories).filter((story) => story !== lead);
 
-  if (lead) document.getElementById("today-lead").append(leadCard(lead));
-  topStories.forEach((story) =>
-    document.getElementById("today-stories").append(storyCard(story))
-  );
+  const leadSlot = document.getElementById("today-lead");
+  const topSlot = document.getElementById("today-stories");
+
+  if (lead) leadSlot.append(heroCard(lead));
+  if (topStories.length) topSlot.append(cardsGrid(topStories.slice(0, 3)));
+  if (topStories.length > 3) topSlot.append(widesList(topStories.slice(3)));
 
   let count = (lead ? 1 : 0) + topStories.length;
   const sectionsSlot = document.getElementById("sections");
@@ -476,8 +530,8 @@ function isSearchEntry(entry) {
 }
 
 function searchRow(entry) {
-  const row = element("article", "story");
-  row.append(storyTitle({ title: entry.title, url: entry.url }, "story-title"));
+  const row = element("article", "row");
+  row.append(storyTitle({ title: entry.title, url: entry.url }, "row-title", "h3"));
 
   const meta = element("p", "story-meta");
   const dateNode = element("time", null, formatShortDate(entry.date));
