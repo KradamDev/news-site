@@ -1,6 +1,125 @@
 {
   "stories": [
     {
+      "date": "2026-12-21",
+      "section": "top",
+      "title": "Water and gas block Chinakuri mine rescue as teams plan 340-metre borehole",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/as-water-hampers-rescue-efforts-at-chinakuri-coal-mine-death-toll-remains-at-42/article71838827.ece"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "top",
+      "title": "Nine migrant workers die of suffocation in Surat furniture unit fire",
+      "source": "The Indian Express",
+      "url": "https://indianexpress.com/article/cities/ahmedabad/surat-furniture-warehouse-fire-nine-dead-ichhapore-11013506/"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "top",
+      "title": "Punjab police use tear gas and detain hundreds as farmers march to Chandigarh",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/india/story/punjab-farmers-chandigarh-march-police-tear-gas-lathicharge-hundreds-detained-3065318-2026-12-20"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "top",
+      "title": "ISRO tests crew module uprighting system ahead of first uncrewed Gaganyaan flight",
+      "source": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/india/isro-successfully-tests-safety-system-for-gaganyaan-crew-module-ahead-of-g1-mission/"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "top",
+      "title": "Campus IT hiring of freshers falls up to 50% as AI takes entry-level work",
+      "source": "NDTV",
+      "url": "https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "india",
+      "title": "Winter session begins with seven sittings, the shortest in two decades",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/parliaments-shortest-winter-session-in-2-decades-begins-tomorrow-oppn-to-flag-sir-bengal-mine-tragedy-among-other-issues-101797771240582.html"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "india",
+      "title": "India summons Pakistan diplomat over Ferozepur infiltration and refusal to take body",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "ai-tech",
+      "title": "Voice AI funding in India doubles to $36 million, but reliability is the test",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/funds-flow-in-but-indian-voice-ai-startups-face-a-reliability-test-126122000657_1.html"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "ai-tech",
+      "title": "India's first homegrown quantum chip to be unveiled in Amaravati on Monday",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/technology/tech-news/india-s-first-homegrown-quantum-chip-to-debut-in-amaravati-on-monday-126122000471_1.html"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "sports",
+      "title": "Harmanpreet and Satghare set up 130-run win as India women seal series",
+      "source": "Cricbuzz",
+      "url": "https://www.cricbuzz.com/cricket-news/141367/satghare-harmanpreet-power-india-to-series-win-in-cape-town-cricbuzzcom"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "sports",
+      "title": "India top both standings at Asian Cadet Cup fencing with 25 medals",
+      "source": "DT Next",
+      "url": "https://www.dtnext.in/news/sports/india-emerges-as-overall-champion-in-asian-cadet-cup-2026"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "sports",
+      "title": "Hockey India League's former Tamil Nadu owners yet to pay ₹2 crore in salaries",
+      "source": "Sportstar",
+      "url": "https://sportstar.thehindu.com/hockey/hil-tamil-nadu-dragons-salary-payment-pending-indian-players-coaches-accord-group-hockey-news/article71838817.ece"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "science",
+      "title": "CeNS smart glass cuts indoor heat by up to 14.5°C and cleans itself",
+      "source": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/science-technology/indian-scientists-develop-smart-glass-to-cut-ac-costs-block-harmful-radiation/"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "science",
+      "title": "Juvenile fishing costs Kerala's marine sector about ₹360 crore a year, study finds",
+      "source": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/cities/kochi/2026/Dec/20/juvenile-fishing-is-costing-keralam-rs-360-crore-loss-annually-flags-study"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "science",
+      "title": "ICAR researchers decode full genome of Assam's Ghoongroo pig",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/going-the-whole-hog-ghoongroo-genome-decoded/articleshow/136883476.cms"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "startups",
+      "title": "Battery Smart files draft papers for ₹1,650 crore IPO to fund swap network",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/ipo/new-ipo-alert-battery-smart-files-drhp-with-sebi-for-1-650-crore-public-offer/article-205326/"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "startups",
+      "title": "Sagar Defence Engineering's ₹3,409 crore IPO to open on December 22",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ipo-calendar-sagar-defence-engineering-supreet-chemicals-to-lead-rs-4000-crore-plus-fundraising-week/articleshow/136893778.cms"
+    },
+    {
       "date": "2026-12-20",
       "section": "top",
       "title": "RBI minutes show five of six members backed 50 bps repo hike",
