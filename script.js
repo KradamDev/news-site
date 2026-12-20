@@ -225,6 +225,9 @@ function thumb(story) {
   image.alt = "";
   image.loading = "lazy";
   image.decoding = "async";
+  // Ask the host for the file without a referrer, and drop the frame if it refuses.
+  image.referrerPolicy = "no-referrer";
+  image.addEventListener("error", () => link.remove());
   link.append(image);
 
   return link;

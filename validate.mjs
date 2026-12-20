@@ -61,10 +61,6 @@ function checkStory(story, where, seenUrls) {
   if (story.image && !/^https?:\/\//i.test(story.image)) {
     fail(`${where}: image must be a URL`);
   }
-
-  if (story.image && !story.imageAlt) {
-    flag(`${where}: image without imageAlt`);
-  }
 }
 
 function checkEdition(edition, path) {

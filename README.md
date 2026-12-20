@@ -41,6 +41,7 @@ You need the server. If you double-click `index.html`, the page opens as a `file
 | `images/` | The author photo in the About block, cropped square and compressed to about 10 KB. |
 | `functions/index.js` | The Cloudflare Pages Function that injects the newest edition into the front page HTML. |
 | `validate.mjs` | Checks an edition before it is committed. `node validate.mjs data/editions/2026-12-18.json`, or `node validate.mjs --all` for the whole archive. |
+| `fetch_images.py` | Fills in a photo for every story from its article's `og:image`. `python3 fetch_images.py` for the newest edition, `--all` for every one. |
 
 ## 3. How one edition is stored
 
@@ -58,8 +59,7 @@ Two things are written each day.
       "summary": "Two or three sentences on why it matters. This is the text under the big headline.",
       "source": "The Hindu",
       "url": "https://www.thehindu.com/...",
-      "image": "https://.../photo.jpg",
-      "imageAlt": "What the photo shows"
+      "image": "https://.../photo.jpg"
     },
     "stories": [
       {
@@ -100,7 +100,6 @@ Two things are written each day.
 | `source` | no | Publication name, e.g. `The Hindu`. |
 | `publishedAt` | no | ISO 8601 with a timezone. Shown in IST. |
 | `image` | no | Any story, not just the lead. A direct URL from the article page. The page shows it as a thumbnail in the 16:9 frame, and leaves the frame out entirely when there is none. |
-| `imageAlt` | no | Describe the photo, for screen readers. Give it whenever you give `image`. |
 
 Section keys are fixed: `india`, `ai-tech`, `sports`, `science`, `startups`. A section that is empty or missing is left off the page entirely — no blank blocks.
 
@@ -114,7 +113,8 @@ If you automate the daily edition, keep to these and the site stays intact:
 4. Never edit `index.html`, `archive.html`, `edition.html`, `search.html`, `style.css`, `script.js` or `functions/`.
 5. Only link to articles that exist, and copy the headline and summary in your own words rather than pasting whole articles.
 6. Set `updatedAt` to the time you wrote the file, in IST (`+05:30`).
-7. Run `node validate.mjs data/editions/YYYY-MM-DD.json` and fix what it reports before committing.
+7. Give every story a photo: run `python3 fetch_images.py`, or set `image` yourself to the article's own `og:image`. A story with no photo still publishes, as text only.
+8. Run `node validate.mjs data/editions/YYYY-MM-DD.json` and fix what it reports before committing.
 
 To publish a day by hand, copy an existing edition file, rename it to the new date, change the content, add the date to `index.json`, add the entry to `archive.json`, append its stories to `search.json`, then run the validator.
 
@@ -153,4 +153,5 @@ To publish by hand, commit and push. To publish somewhere else, any static host 
 - **Archive rows show a date but no headline** — `data/archive.json` is missing that date, so the page fell back to the date list.
 - **A date is missing from the archive** — the site reads `data/index.json`, not the folder. Add the date to the list.
 - **A story does not appear** — it has no `url`, or the `url` does not start with `http`. The page skips those on purpose.
+- **A story shows no photo** — either the edition has no `image` for it, or the host refused `fetch_images.py`. Run that script where the network is open; outlets that block scripted requests (Times of India, NDTV) will still refuse.
 - **Dates look off by one day** — write dates as `YYYY-MM-DD`. The page reads that as a calendar date, not as a time.
