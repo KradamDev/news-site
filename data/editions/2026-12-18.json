@@ -8,7 +8,7 @@
       "source": "Business Standard",
       "url": "https://www.business-standard.com/india-news/bengal-chinakuri-coal-mine-blast-death-toll-rises-to-33-126121700537_1.html",
       "publishedAt": "2026-12-17T13:43:00+05:30",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
       "imageCredit": "Wikimedia Commons"
     },
     "stories": [
@@ -18,7 +18,8 @@
         "source": "The Hindu",
         "url": "https://www.thehindu.com/news/national/india-pakistan-border-ferozepur-infiltration-bid-border-security-force/article71826394.ece",
         "publishedAt": "2026-12-17T14:31:00+05:30",
-        "image": "https://th-i.thgim.com/public/incoming/3ylx9s/article71826402.ece/alternates/LANDSCAPE_1200/PTI11_29_2025_000284B.jpg"
+        "image": "https://th-i.thgim.com/public/incoming/3ylx9s/article71826402.ece/alternates/LANDSCAPE_1200/PTI11_29_2025_000284B.jpg",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg"
       },
       {
         "title": "Pathirana becomes IPL's most expensive buy at 28 crore rupees",
@@ -65,7 +66,7 @@
         "source": "PIB",
         "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351143&lang=2&reg=48",
         "publishedAt": "2026-12-17T19:50:00+05:30",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
         "imageCredit": "Wikimedia Commons"
       },
       {
@@ -74,7 +75,7 @@
         "source": "The Telegraph",
         "url": "https://www.telegraphindia.com/india/gst-overhaul-anti-doping-law-banking-reforms-centre-lines-up-six-bills-for-winter-session/cid/2194880",
         "publishedAt": "2026-12-17T21:24:00+05:30",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
         "imageCredit": "Wikimedia Commons"
       }
     ],
@@ -125,7 +126,8 @@
         "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350944",
         "publishedAt": "2026-12-17T15:26:00+05:30",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp.png",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp"
       }
     ],
     "startups": [

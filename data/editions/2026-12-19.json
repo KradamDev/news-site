@@ -9,7 +9,8 @@
       "url": "https://www.thehindu.com/news/national/west-bengal/centre-forms-high-level-panel-to-probe-chinakuri-coal-mine-blast/article71830507.ece",
       "publishedAt": "2026-12-18T14:51:00+05:30",
       "image": "https://th-i.thgim.com/public/incoming/r4usxt/article71830519.ece/alternates/LANDSCAPE_1200/PTI12_18_2026_000054B.jpg",
-      "imageAlt": "Prime Minister Narendra Modi, flanked by Home Minister Amit Shah and officials, chairs a review meeting on the Asansol coal mine rescue operations."
+      "imageAlt": "Prime Minister Narendra Modi, flanked by Home Minister Amit Shah and officials, chairs a review meeting on the Asansol coal mine rescue operations.",
+      "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg"
     },
     "stories": [
       {
@@ -18,14 +19,16 @@
         "source": "The Hindu",
         "url": "https://www.thehindu.com/news/national/india-had-received-fdi-commitment-of-250-billion-from-canada-piyush-goyal/article71830581.ece",
         "publishedAt": "2026-12-18T15:17:00+05:30",
-        "image": "https://th-i.thgim.com/public/incoming/y1mof/article71830659.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-18%20at%2015.40.40.jpeg"
+        "image": "https://th-i.thgim.com/public/incoming/y1mof/article71830659.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-18%20at%2015.40.40.jpeg",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg"
       },
       {
         "title": "Supreme Court tells Bengal to revisit denial of welfare benefits to SIR-deleted voters",
         "summary": "The court said social security measures are part of the right to life under Article 21 and asked Solicitor General Tushar Mehta to advise the state government to revisit its policy decisions. The matter will be heard next on January 4.",
         "source": "The Hindu",
         "url": "https://www.thehindu.com/news/national/west-bengal/supreme-court-asks-bengal-government-to-revisit-policy-on-welfare-benefits-for-voters-deleted-during-sir/article71830678.ece",
-        "image": "https://th-i.thgim.com/public/incoming/kywk50/article71830772.ece/alternates/LANDSCAPE_1200/Navodaya-row_-TG61GUACFV.3.jpg.jpg"
+        "image": "https://th-i.thgim.com/public/incoming/kywk50/article71830772.ece/alternates/LANDSCAPE_1200/Navodaya-row_-TG61GUACFV.3.jpg.jpg",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg"
       },
       {
         "title": "Government to call Meta over blocking of rival AI agents on WhatsApp",
@@ -33,7 +36,7 @@
         "source": "India Today",
         "url": "https://www.indiatoday.in/technology/news/story/india-to-question-meta-over-whatsapp-blocking-rival-ai-agents-3064260-2026-12-18",
         "publishedAt": "2026-12-18T17:36:00+05:30",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
         "imageCredit": "Wikimedia Commons"
       },
       {
@@ -55,7 +58,8 @@
         "source": "PIB",
         "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351320&lang=1&reg=3",
         "publishedAt": "2026-12-18T13:31:00+05:30",
-        "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/Pic(1)_20261218133212_da965a.jpeg"
+        "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/Pic(1)_20261218133212_da965a.jpeg",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg"
       },
       {
         "title": "Air India flies Delhi-London on fuel made from used cooking oil",
@@ -64,14 +68,16 @@
         "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2351442&lang=2&reg=48",
         "publishedAt": "2026-12-18T16:35:00+05:30",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/VT-JRF_%40_JFK%2C_2024-11-04_%28cropped%29.png/960px-VT-JRF_%40_JFK%2C_2024-11-04_%28cropped%29.png",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg"
       },
       {
         "title": "Supreme Court orders ₹1 lakh recovery from Bihar magistrate over bail defiance",
         "summary": "The court ordered the sum recovered from the salary of sub-divisional judicial magistrate Sandeep Sahil, who kept a man in custody for six days despite an order granting bail, and barred him from criminal work until he is trained.",
         "source": "The Hindu",
         "url": "https://www.thehindu.com/news/national/supreme-court-orders-bihar-magistrate-to-pay-1-lakh-undergo-training-for-jailing-man-in-defiance-of-its-bail-order/article71830822.ece",
-        "image": "https://th-i.thgim.com/public/incoming/8begpg/article71830812.ece/alternates/LANDSCAPE_1200/TH17-KDR-Not-poGV7GUQAIR.3.jpg.jpg"
+        "image": "https://th-i.thgim.com/public/incoming/8begpg/article71830812.ece/alternates/LANDSCAPE_1200/TH17-KDR-Not-poGV7GUQAIR.3.jpg.jpg",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg"
       },
       {
         "title": "Fifteen Indian seafarers safe after tanker is hit in Strait of Hormuz",
@@ -79,7 +85,7 @@
         "source": "The Hindu",
         "url": "https://www.thehindu.com/news/national/singapore-flagged-oil-tanker-targeted-in-strait-of-hormuz-all-15-indian-seafarers-safe/article71830483.ece",
         "publishedAt": "2026-12-18T14:33:00+05:30",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
         "imageCredit": "Wikimedia Commons"
       }
     ],
@@ -91,7 +97,8 @@
         "url": "https://www.barandbench.com/news/voice-personal-to-singers-bombay-high-court-restrains-ai-use-of-shreya-ghoshals-voice-image",
         "publishedAt": "2026-12-18T09:16:00+05:30",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Mumbai_03-2016_41_Bombay_High_Court.jpg/960px-Mumbai_03-2016_41_Bombay_High_Court.jpg",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Utah_Data_Center_Panorama_%28cropped%29.jpg/960px-Utah_Data_Center_Panorama_%28cropped%29.jpg"
       },
       {
         "title": "Chip design firms can get up to ₹120 crore each under Semicon 2.0",
@@ -127,7 +134,8 @@
         "source": "Hockey India",
         "url": "https://www.hockeyindia.org/news/day-3-results-16th-hockey-india-senior-women-national-championship-2026",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rani_ki_vav_02.jpg/960px-Rani_ki_vav_02.jpg",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pollock_to_Hussey.jpg/960px-Pollock_to_Hussey.jpg"
       },
       {
         "title": "Ranaware and Chandra set Khelo India Youth Games records",
@@ -144,7 +152,8 @@
         "source": "Sportstar",
         "url": "https://sportstar.thehindu.com/volleyball/pvl-2026-mumbai-meteors-semifinal-qualified-calicut-heroes-kochi-spikers-results-today/article71832422.ece",
         "publishedAt": "2026-12-18T16:39:00+05:30",
-        "image": "https://ss-i.thgim.com/public/incoming/jj428j/article71832508.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-18%20at%209.01.12%20PM.jpeg"
+        "image": "https://ss-i.thgim.com/public/incoming/jj428j/article71832508.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-18%20at%209.01.12%20PM.jpeg",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pollock_to_Hussey.jpg/960px-Pollock_to_Hussey.jpg"
       }
     ],
     "science": [
@@ -154,7 +163,8 @@
         "source": "Research Matters",
         "url": "https://researchmatters.in/news/new-study-shows-how-cosmic-shockwaves-could-transform-space-dust-into-the-building-blocks-of-organic-chemistry",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp.png",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp"
       },
       {
         "title": "CCMB study finds TB protein that, when removed, cuts bacterial load tenfold",
@@ -163,7 +173,8 @@
         "url": "https://timesofindia.indiatimes.com/city/hyderabad/ccmb-scientists-crack-tbs-armour-bacterial-load-drops-tenfold/articleshow/136857562.cms",
         "publishedAt": "2026-12-18T21:24:00+05:30",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp.png",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp"
       },
       {
         "title": "Gut microbes of two tribal communities still reflect traditional diets",
@@ -172,7 +183,8 @@
         "url": "https://timesofindia.indiatimes.com/city/hyderabad/uoh-study-finds-traditional-gut-microbes-persist-among-chenchus-savaras/articleshow/136857419.cms",
         "publishedAt": "2026-12-18T21:17:00+05:30",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp.png",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp"
       }
     ],
     "startups": [

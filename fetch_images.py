@@ -41,12 +41,12 @@ STOP = set(
 
 # Tier 3: one verified Commons photo per section.
 SECTION_IMAGE = {
-    "india": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg",
+    "india": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
     "ai-tech": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Utah_Data_Center_Panorama_%28cropped%29.jpg/960px-Utah_Data_Center_Panorama_%28cropped%29.jpg",
     "sports": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pollock_to_Hussey.jpg/960px-Pollock_to_Hussey.jpg",
-    "science": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp.png",
+    "science": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp",
     "startups": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/UB_City_towers%2C_Bangalore_%282025%29.jpg/960px-UB_City_towers%2C_Bangalore_%282025%29.jpg",
-    "top": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg",
+    "top": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
 }
 
 # For front-page stories we do not know the section, so guess it from the words.
@@ -237,7 +237,21 @@ def fill(story, section, counts):
     counts["section"] += 1
 
 
+def check_section_images():
+    """A section photo that 404s would leave stories blank, so prove each one first."""
+    for key, url in list(SECTION_IMAGE.items()):
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": UA}, method="HEAD")
+            with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+                if not (response.headers.get("Content-Type") or "").startswith("image/"):
+                    raise ValueError("not an image")
+        except Exception as error:
+            print("  dropping %s section photo: %s" % (key, str(error)[:50]))
+            SECTION_IMAGE.pop(key, None)
+
+
 def main():
+    check_section_images()
     files = sorted(glob.glob("data/editions/*.json"), reverse=True)
     if not files:
         sys.exit("No editions found. Run this from the repo root.")
@@ -252,6 +266,12 @@ def main():
         entries = stories_of(edition)
         with ThreadPoolExecutor(max_workers=WORKERS) as pool:
             list(pool.map(lambda pair: fill(pair[0], pair[1], counts), entries))
+
+        # A second picture to fall back on if the first one will not load.
+        for story, section in entries:
+            backup = SECTION_IMAGE.get(guess_section(story, section))
+            if backup and backup != story.get("image"):
+                story["imageFallback"] = backup
 
         with open(path, "w") as handle:
             json.dump(edition, handle, indent=2, ensure_ascii=False)

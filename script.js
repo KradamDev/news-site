@@ -225,9 +225,19 @@ function thumb(story) {
   image.alt = "";
   image.loading = "lazy";
   image.decoding = "async";
-  // Ask the host for the file without a referrer, and drop the frame if it refuses.
+  // Ask the host for the file without a referrer. If it refuses, try the
+  // backup picture once, then drop the frame rather than show a broken image.
   image.referrerPolicy = "no-referrer";
-  image.addEventListener("error", () => link.remove());
+  let triedBackup = false;
+  image.addEventListener("error", () => {
+    const backup = typeof story.imageFallback === "string" ? story.imageFallback : "";
+    if (!triedBackup && backup && backup !== image.src) {
+      triedBackup = true;
+      image.src = backup;
+      return;
+    }
+    link.remove();
+  });
   link.append(image);
 
   return link;

@@ -9,7 +9,8 @@
       "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
       "publishedAt": "2026-12-19T15:20:00+05:30",
       "image": "https://th-i.thgim.com/public/incoming/4hdl43/article71834685.ece/alternates/LANDSCAPE_1200/20261211415L.jpg",
-      "imageAlt": "Reserve Bank of India Governor Sanjay Malhotra in a file photograph."
+      "imageAlt": "Reserve Bank of India Governor Sanjay Malhotra in a file photograph.",
+      "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/UB_City_towers%2C_Bangalore_%282025%29.jpg/960px-UB_City_towers%2C_Bangalore_%282025%29.jpg"
     },
     "stories": [
       {
@@ -26,7 +27,8 @@
         "source": "The Hindu",
         "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
         "publishedAt": "2026-12-19T22:46:00+05:30",
-        "image": "https://th-i.thgim.com/public/incoming/3nc2cw/article71834395.ece/alternates/LANDSCAPE_1200/vbk-social%20media%20children%20india-iStock-1395154390.jpg"
+        "image": "https://th-i.thgim.com/public/incoming/3nc2cw/article71834395.ece/alternates/LANDSCAPE_1200/vbk-social%20media%20children%20india-iStock-1395154390.jpg",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg"
       },
       {
         "title": "Hormuz disruption added $41 billion to India's energy import bill",
@@ -34,7 +36,8 @@
         "source": "The Hindu",
         "url": "https://www.thehindu.com/news/national/india-rides-out-historic-hormuz-oil-shock-through-deft-diplomacy-but-pays-41-billion-price/article71834520.ece",
         "publishedAt": "2026-12-19T14:20:00+05:30",
-        "image": "https://th-i.thgim.com/public/incoming/uvakj2/article71834546.ece/alternates/LANDSCAPE_1200/20261218397L.jpg"
+        "image": "https://th-i.thgim.com/public/incoming/uvakj2/article71834546.ece/alternates/LANDSCAPE_1200/20261218397L.jpg",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg"
       },
       {
         "title": "Bose Institute study overturns 50-year-old model of bacterial gene regulation",
@@ -42,7 +45,8 @@
         "source": "DD News",
         "url": "https://ddnews.gov.in/en/indian-scientists-challenge-50-year-old-model-of-bacterial-gene-regulation/",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp.png",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp"
       }
     ]
   },
@@ -54,7 +58,7 @@
         "source": "Hindustan Times",
         "url": "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html",
         "publishedAt": "2026-12-19T22:34:00+05:30",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
         "imageCredit": "Wikimedia Commons"
       },
       {
@@ -63,7 +67,7 @@
         "source": "Deccan Herald",
         "url": "https://www.deccanherald.com/india/nhai-cannot-charge-commuters-for-roads-in-disrepair-supreme-court-rules-upholds-80-toll-cut-on-nh-44-4260685",
         "publishedAt": "2026-12-19T18:51:00+05:30",
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_New_Delhi.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
         "imageCredit": "Wikimedia Commons"
       },
       {
@@ -72,7 +76,8 @@
         "source": "The Hindu",
         "url": "https://www.thehindu.com/news/national/four-jem-associates-held-in-jks-pulwama-ak-rifles-four-chinese-hand-grenades-recovered/article71834909.ece",
         "publishedAt": "2026-12-19T21:34:00+05:30",
-        "image": "https://th-i.thgim.com/public/incoming/8j0tzu/article71834961.ece/alternates/LANDSCAPE_1200/HZ45pJ8bYAALN6m.jpg"
+        "image": "https://th-i.thgim.com/public/incoming/8j0tzu/article71834961.ece/alternates/LANDSCAPE_1200/HZ45pJ8bYAALN6m.jpg",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/960px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg"
       }
     ],
     "ai-tech": [
@@ -82,7 +87,8 @@
         "source": "The Hindu",
         "url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-helium-touting-best-in-class-intelligence-for-high-volume-workflows/article71834193.ece",
         "publishedAt": "2026-12-19T12:13:00+05:30",
-        "image": "https://th-i.thgim.com/public/incoming/xybpwq/article71834243.ece/alternates/LANDSCAPE_1200/2026-09-08T110013Z_1855003550_RC28HEA1K0MI_RTRMADP_3_EU-ALPHABET-ANTITRUST-EXCLUSIVE.JPG"
+        "image": "https://th-i.thgim.com/public/incoming/xybpwq/article71834243.ece/alternates/LANDSCAPE_1200/2026-09-08T110013Z_1855003550_RC28HEA1K0MI_RTRMADP_3_EU-ALPHABET-ANTITRUST-EXCLUSIVE.JPG",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Utah_Data_Center_Panorama_%28cropped%29.jpg/960px-Utah_Data_Center_Panorama_%28cropped%29.jpg"
       },
       {
         "title": "Andhra Pradesh rolls out AI platform to turn messages into official tasks",
@@ -91,7 +97,8 @@
         "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/19/in-a-first-ap-rolls-out-ai-system-for-delivery-of-smart-governance",
         "publishedAt": "2026-12-19T02:51:00+05:30",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/960px-Tirumala_090615.jpg",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Utah_Data_Center_Panorama_%28cropped%29.jpg/960px-Utah_Data_Center_Panorama_%28cropped%29.jpg"
       }
     ],
     "sports": [
@@ -102,7 +109,8 @@
         "url": "https://www.thehindu.com/sport/nikhat-punches-her-way-into-the-final/article71835789.ece",
         "publishedAt": "2026-12-19T22:47:00+05:30",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nikhatzareen_Cropped.jpg/960px-Nikhatzareen_Cropped.jpg",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pollock_to_Hussey.jpg/960px-Pollock_to_Hussey.jpg"
       },
       {
         "title": "Four meet records fall at Khelo India Youth Games athletics",
@@ -122,7 +130,8 @@
         "url": "https://www.telegraphindia.com/india/from-bankura-eyes-on-saturns-deep-interior-for-electricity-from-a-pressure-resistant-crystal-prnt/cid/2195081",
         "publishedAt": "2026-12-19T07:43:00+05:30",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp.png",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp"
       },
       {
         "title": "IIT Jodhpur study traces genetic history of Thar Desert communities",
@@ -131,7 +140,8 @@
         "url": "https://timesofindia.indiatimes.com/city/jaipur/iit-jodhpur-study-decodes-genetic-history-of-thar-desert-communities-finds-links-to-indus-valley-civilisation-west-eurasian-ancestry-and-medieval-migrations-pastoralists-show-stronger-genetic-signals-linked-to-adult-milk-digestion/articleshow/136874132.cms",
         "publishedAt": "2026-12-19T16:01:00+05:30",
         "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/IIT_Jodhpur.jpg",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp"
       },
       {
         "title": "Osmania University develops chemical-free way to keep palm sap fresh six months",
@@ -140,7 +150,8 @@
         "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/19/osmania-university-develops-chemical-free-technology-to-keep-neera-fresh-for-six-months",
         "publishedAt": "2026-12-19T03:19:00+05:30",
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp.png",
-        "imageCredit": "Wikimedia Commons"
+        "imageCredit": "Wikimedia Commons",
+        "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gaganyaan_vehicle_used_for_TVD1_mission.webp/960px-Gaganyaan_vehicle_used_for_TVD1_mission.webp"
       }
     ],
     "startups": [
