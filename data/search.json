@@ -1,6 +1,139 @@
 {
   "stories": [
     {
+      "date": "2026-12-23",
+      "section": "top",
+      "title": "JSW proposes ₹45,000 crore Singur project, EV plant in first phase",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/singur-back-on-west-bengal-industrial-map-jsw-to-invest-25000-crore-in-ev-plant/article71844705.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "top",
+      "title": "Rajya Sabha clears Bill extending Delhi demolition amnesty to 2030",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-bill-that-extends-amnesty-for-unauthorised-delhi-constructions/article71846035.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "top",
+      "title": "Chinakuri mine: 36 bodies recovered, 20 miners still feared trapped",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/chinakuri-asansol-mine-blast-rescue-death-toll-updates-december-22-2026/article71843730.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "top",
+      "title": "India beat Sri Lanka by five wickets in first T20I at Rajkot",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-first-t20i-axar-top-order-help-men-in-blue-go-one-up/article71846524.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "top",
+      "title": "HCLTech and AMD open AI factory hub in Chennai",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Industry/hcltech-amd-launch-ai-infrastructure-testing-hub-in-chennai/article71844392.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "top",
+      "title": "Traya raises ₹500 crore from Verlinvest at ₹3,200 crore valuation",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "india",
+      "title": "NIA searches 13 locations in Tamil Nadu over alleged LTTE revival",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/nia-searches-multiple-locations-in-tamil-nadu-in-probe-into-alleged-ltte-links/article71844275.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "india",
+      "title": "Bank loan write-offs fall to five-year low of ₹1.36 lakh crore",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/bank-loan-write-offs-fell-to-five-year-low-of-136-lakh-crore-in-2025-26-even-as-recoveries-rose/article71844204.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "india",
+      "title": "Defence Ministry signs ₹440 crore contract with BEL for Navy systems",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/defence-ministry-signs-contract-with-bel-for-two-shakti-electronic-warfare-systems-for-navy/article71845923.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "ai-tech",
+      "title": "Bodhan AI releases four open models for Indian-language education",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/bodhan-ai-launches-four-foundational-models-to-strengthen-ai-infrastructure-for-education/article71844501.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "ai-tech",
+      "title": "Google brings connected apps to AI Mode and Gemini in India",
+      "source": "Google India",
+      "url": "https://blog.google/intl/en-in/products/bringing-connected-apps-to-ai-mode-in-search-and-the-gemini-app-in-india/"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "ai-tech",
+      "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/anthropic-launches-claude-56-models-with-tighter-safeguards/article71843715.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "sports",
+      "title": "Aman Sehrawat wins 61kg gold at National wrestling championships",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sport/national-wrestling-championships-2026-aman-sehrawat-wins-61kg-gold-rajat-ruhal-125kg-title/article71846485.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "sports",
+      "title": "Bengaluru FC held to goalless draw by Punjab FC, stays top of ISL",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sport/football/isl-wasteful-bengaluru-fails-to-break-deadlock-against-punjab/article71845550.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "science",
+      "title": "CCMB finds gene that lets invasive African catfish survive dirty water",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/ccmb-unlocks-african-catfishs-survival-secrets/article71844936.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "science",
+      "title": "IIT Madras co-leads India-EU project to make hydrogen from waste",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/iit-madras-co-leads-india-eu-project-to-make-hydrogen-from-waste/article71843704.ece"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "science",
+      "title": "Study finds rising CO2 is shrinking the upper atmosphere over south India",
+      "source": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/22/co2-cuts-upper-air-over-southern-india-study"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "startups",
+      "title": "Solar lender Metafin raises ₹150 crore in Series B led by Lightrock",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "startups",
+      "title": "Scaler takes Wipro's Bengaluru campus on 30-year lease for ₹1,700 crore",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/scaler-takes-wipros-20-acre-campus-at-e-city-on-a-30-year-lease-for-1700-crore/article71846134.ece"
+    },
+    {
       "date": "2026-12-22",
       "section": "top",
       "title": "Delhi bus crash kills eight and injures 35 in Sangam Vihar",
