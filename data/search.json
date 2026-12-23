@@ -1,6 +1,125 @@
 {
   "stories": [
     {
+      "date": "2026-12-24",
+      "section": "top",
+      "title": "All 10 accused held in Chinakuri mine blast as firm's founder-director is arrested",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/others/all-10-accused-arrested-in-chinakuri-mine-blast-case-mining-firm-director-gm-held-101798053069240.html"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "top",
+      "title": "Dense fog delays hundreds of flights at Delhi airport as passengers wait onboard",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/over-100-flights-face-delays-as-dense-fog-impacts-operations-at-delhi-airport/article71847740.ece"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "top",
+      "title": "Nine workers die in their sleep as generator fumes fill Odisha house",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/odisha/workers-die-of-suffocation-in-odishas-kandhamal-district-updates/article71847840.ece"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "top",
+      "title": "WhatsApp faces CCI scrutiny over blocking rival AI agents",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/article71847604.ece"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "top",
+      "title": "Mandhana and Shafali centuries give India women 3-0 series sweep",
+      "source": "Cricbuzz",
+      "url": "https://www.cricbuzz.com/cricket-news/141411/shafali-varma-smriti-mandhana-power-india-to-3-0-win"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "india",
+      "title": "DTC's initial report says brakes worked in Sangam Vihar bus crash",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/dtc-initiates-termination-of-sangam-vihar-accident-driver-initial-probe-finds-brakes-working-speed-at-397-kmph/article71848220.ece"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "india",
+      "title": "ED files chargesheet against Azam Khan over Jauhar university funds",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/ed-files-money-laundering-chargesheet-against-azam-khan-jauhar-trust/articleshow/136992259.cms"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "india",
+      "title": "Bombay HC clears demolition of Musafirkhana, once Dawood Ibrahim's home",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/high-court-dismisses-plea-against-demolition-of-dawoods-former-residence-in-mumbai/article71848458.ece"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "ai-tech",
+      "title": "Only 13% of Indian firms reach top AI maturity, PwC survey finds",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/ai/ai-insights/indian-companies-rush-to-scale-ai-but-struggle-to-turn-pilots-into-returns/articleshow/136984318.cms"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "ai-tech",
+      "title": "Centre weighs subsidy scheme for AI inference under IndiaAI Mission",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/tech/technology/govt-weighs-sops-to-run-ai-at-scale/articleshow/136960561.cms"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "sports",
+      "title": "Shreyas Iyer to captain India in Zimbabwe ODI series; Kishan vice-captain",
+      "source": "ICC",
+      "url": "https://www.icc-cricket.com/news/india-announce-strong-squad-for-home-zimbabwe-odi-series"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "sports",
+      "title": "FC Goa beat Mohun Bagan 2-1 to close in on the ISL leaders",
+      "source": "myKhel",
+      "url": "https://www.mykhel.com/news/sports-bulletin-dec-23-india-beat-sri-lanka-by-five-wickets-vaibhav-makes-history-fc-goa-stun-bagan-462821.html"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "science",
+      "title": "Gaganyaan's first uncrewed flight slips to early 2027, crewed mission by 2028",
+      "source": "PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353829&lang=1&reg=3"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "science",
+      "title": "Panel asks ISRO to build a satellite that can spot farm fires at night",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/isro-should-make-satellites-capable-of-monitoring-farm-fires-around-the-clock-rajya-sabha-standing-committee/article71849670.ece"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "startups",
+      "title": "Hocco raises ₹460 crore from Sofina to expand its ice cream business",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/hocco-raises-460-cr-from-sofina-in-a-mix-of-primary-and-secondary-share-sale-11797939542653.html"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "startups",
+      "title": "Bounce raises ₹245 crore from Sofina and Eicher at ₹1,000 crore valuation",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/funding/bounce-raises-rs-245-crore-from-eicher-motors-sofina-in-latest-boost-to-ev-funding-14110288.html"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "startups",
+      "title": "Startup funding stays flat at $11.9 billion as deal count falls 38%",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/start-ups/india-s-startup-funding-market-saw-fewer-deals-but-bigger-bets-in-2026-126122300902_1.html"
+    },
+    {
       "date": "2026-12-23",
       "section": "top",
       "title": "JSW proposes ₹45,000 crore Singur project, EV plant in first phase",
