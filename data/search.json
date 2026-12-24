@@ -1,6 +1,118 @@
 {
   "stories": [
     {
+      "date": "2026-12-25",
+      "section": "top",
+      "title": "Bill to raise foreign investment cap in PSU banks to 49% sent to Standing Committee",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "top",
+      "title": "Lok Sabha clears three GST Bills that end tax officers' power to arrest",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "top",
+      "title": "IT Ministry seeks public views on a regulatory framework for AI",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "top",
+      "title": "India beat Sri Lanka by 30 runs to seal T20I series 2-0 in Cuttack",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sport/cricket/india-sri-lanka-second-mens-t20i-cuttack-december-24-2026/article71853807.ece"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "top",
+      "title": "SHANTI Act comes into force, opening nuclear power to private companies",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/shanti-act-on-nuclear-energy-comes-into-force/article71853600.ece"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "top",
+      "title": "Zouk raises ₹135 crore from Tata Capital fund to open 100 stores",
+      "source": "The Week",
+      "url": "https://www.theweek.in/wire-updates/business/2026/12/24/bag-brand-zouk-raises-rs-135-cr-in-funding-round-led-by-tata-capital-s-pe-fund.html"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "india",
+      "title": "Supreme Court stays Madras High Court order to demolish 245 houses in Kolathur",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/demolition-of-encroachments-in-kolathur-supreme-court-stays-madras-high-court-order/article71852083.ece"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "india",
+      "title": "IAF airlifts over 200 people stranded after snowfall shuts Zojila Pass",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/india/srinagarleh-road-shut-after-heavy-snowfall-iaf-airlifts-over-200-stranded-people-in-ladakh/articleshow/137022530.cms"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "ai-tech",
+      "title": "C-DAC's plan to buy 3,300 GPUs for sovereign AI faces long delay",
+      "source": "Mint",
+      "url": "https://www.livemint.com/ai/india-ai-mission-c-dac-gpu-shortage-gpu-procurement-sovereign-ai-artificial-intelligence-bharatgen-sarvam-meity-11798008871069.html"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "ai-tech",
+      "title": "Telangana ties up with ElevenLabs for voice AI helplines in Indian languages",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/telangana-partners-with-elevenlabs-to-develop-multilingual-ai-powered-helplines-14110576.html"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "sports",
+      "title": "Bumrah begins training in Ahmedabad ahead of five-Test series against Australia",
+      "source": "Sportstar",
+      "url": "https://sportstar.thehindu.com/cricket/jasprit-bumrah-begins-training-in-ahmedabad-border-gavaskar-trophy-2027/article71853285.ece"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "sports",
+      "title": "Anmol Kharb wins second Senior National badminton title in Bhubaneswar",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/sports/badminton/anmol-kharb-beats-ashmita-chaliha-to-clinch-second-senior-nationals-title/articleshow/137022543.cms"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "science",
+      "title": "Deep Ocean Mission enters Phase II with ₹1,253.60 crore for two years",
+      "source": "PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354537"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "science",
+      "title": "Centre commits ₹1,214 crore to 23 research and development projects",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Industry/centre-commits-1214-cr-to-23-rd-projects-under-second-rdi-cohort/article71853217.ece"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "startups",
+      "title": "Atomgrid raises ₹20 crore from Aavishkaar Capital to expand R&D",
+      "source": "Indian Startup News",
+      "url": "https://indianstartupnews.com/funding/specialty-chemicals-startup-atomgrid-raises-rs-20-crore-from-aavishkaar-capital-12937399"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "startups",
+      "title": "Atomberg Innovation raises ₹82 crore in Series A for motors business",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-24-2026"
+    },
+    {
       "date": "2026-12-24",
       "section": "top",
       "title": "All 10 accused held in Chinakuri mine blast as firm's founder-director is arrested",
