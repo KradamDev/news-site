@@ -1,6 +1,111 @@
 {
   "stories": [
     {
+      "date": "2026-12-26",
+      "section": "top",
+      "title": "At least eight Assam workers killed in Meghalaya rat-hole coal mine blast",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "top",
+      "title": "CBI brings back Mahadev betting case accused Anil Agrawal from Dubai",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai/article71855680.ece"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "top",
+      "title": "Pune police question 30 in ₹92.54 crore Bank of Maharashtra cyber fraud",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-pune-police-question-30-people-examine-around-60000-accounts/article71855975.ece"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "top",
+      "title": "India U-19 beat Pakistan by one wicket to win Asia Cup",
+      "source": "Cricbuzz",
+      "url": "https://www.cricbuzz.com/live-cricket-scores/175720/paku19-vs-indu19-final-acc-mens-u19-asia-cup-2026"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "top",
+      "title": "TCS and TPG put ₹850 crore more into AI data centre venture HyperVault",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/tcs-tpg-step-up-ai-data-centre-investment-india-it-services-company-hcl-tech-11798173168872.html"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "top",
+      "title": "DRDO completes deep-dive trials of autonomous underwater vehicle in Arabian Sea",
+      "source": "PIB",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355199&lang=2&reg=48"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "india",
+      "title": "Fire guts seven houseboats on Srinagar's Dal Lake; 50 tourists rescued",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/several-houseboats-huts-catch-fire-on-jks-dal-lake-no-casualties/article71855545.ece"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "india",
+      "title": "Supreme Court invokes Article 142 to appoint Scheduled Caste woman as Delhi district judge",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/supreme-court-invokes-article-142-powers-to-appoint-scheduled-caste-woman-as-delhi-district-judge/article71855887.ece"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "india",
+      "title": "ILD builder and son sent to four-day police remand in Gurugram fire case",
+      "source": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/gurugram/gurugram-fire-ild-builder-son-sent-to-4-day-police-remand-duo-was-not-trying-to-flee-abroad-says-official/"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "ai-tech",
+      "title": "Google's 1 GW Visakhapatnam AI hub will use air cooling to save water",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/air-cooled-clean-powered-is-how-google-plans-to-build-its-1-gw-vizag-ai-hub/article71856088.ece"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "sports",
+      "title": "Aamuktha Guntaka set to become India's second youngest woman grandmaster",
+      "source": "Sportstar",
+      "url": "https://sportstar.thehindu.com/chess/aamuktha-guntaka-india-second-youngest-woman-grandmaster-wgm-norms-chess-details/article71855925.ece"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "sports",
+      "title": "India women begin three-match T20I series against South Africa in Benoni",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sport/cricket/india-women-vs-south-africa-women-first-t20-international-in-benoni/article71855901.ece"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "science",
+      "title": "Naidu launches Red Balloon Aerospace's two near-space projects ALTIS and VISTA",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/near-space-sector-offers-immense-opportunities-says-andhra-pradesh-chief-minister-chandrababu-naidu/article71856363.ece"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "startups",
+      "title": "Sarvam AI's FY26 net loss widens to ₹366 crore as GPU spending surges",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "startups",
+      "title": "Unacademy founders launch Longshot Capital, a ₹700 crore AI and deeptech fund",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html"
+    },
+    {
       "date": "2026-12-25",
       "section": "top",
       "title": "Bill to raise foreign investment cap in PSU banks to 49% sent to Standing Committee",
