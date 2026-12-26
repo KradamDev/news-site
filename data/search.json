@@ -1,6 +1,104 @@
 {
   "stories": [
     {
+      "date": "2026-12-27",
+      "section": "top",
+      "title": "Avalanches and boulder strike kill at least eight in Kashmir and Ladakh",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "top",
+      "title": "BJP-SAD alliance wins 18 of 35 Chandigarh municipal wards, AAP falls to two",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-poll-results-final-on-december-26-2026/article71858452.ece"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "top",
+      "title": "Shafali Verma and Richa Ghosh steer India Women to five-wicket win in first T20I",
+      "source": "Cricket World",
+      "url": "https://www.cricketworld.com/ghosh-and-verma-secure-win-for-india-women-in-1st-t20i-at-willowmoore-park-benoni/114990.htm"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "top",
+      "title": "Rescuers find no trace on first day of search at Meghalaya mine; work resumes Sunday",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "top",
+      "title": "ISRO validates primary float circuits for Gaganyaan crew module uprighting system",
+      "source": "ISRO",
+      "url": "https://www.isro.gov.in/functional_validation_of_Crew_Module_Uprighting_System_for_GaganyaanG1_Mission.html"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "india",
+      "title": "Families protest at Chinakuri mine over slow dewatering as rescue enters 13th day",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/tension-outside-chinakuri-mine-in-bengal-as-families-protest-delay-in-dewatering/article71858954.ece"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "india",
+      "title": "Armed Forces Tribunal denies bail to IAF squadron leader in Operation Sindoor case",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/aft-denies-bail-to-iaf-officer-accused-of-feigning-headache-disobeying-orders-during-operation-sindoor/article71858390.ece"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "ai-tech",
+      "title": "India has world's largest AI workforce at 7.29 lakh, CBRE report says",
+      "source": "IANS",
+      "url": "https://ianslive.in/india-overtakes-us-china-to-become-worlds-largest-ai-talent-hub-report--20261226150154"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "ai-tech",
+      "title": "Routine IT roles at risk from AI, government tells Parliament",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/india/routine-roles-in-it-sector-are-at-risk-from-ai-govt/articleshow/137051995.cms"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "sports",
+      "title": "Shreyanka Patil hits 31 runs in an over, a women's List A world record",
+      "source": "Rediff",
+      "url": "https://www.rediff.com/cricket/report/shreyanka-patil-sets-world-record-in-womens-list-a-cricket/20261226.htm"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "sports",
+      "title": "Hockey India agrees to clear Tamil Nadu franchise's unpaid salaries before HIL season",
+      "source": "Sportstar",
+      "url": "https://sportstar.thehindu.com/hockey/hockey-india-league-tamil-nadu-strikers-owner-outstanding-salaries-update/article71860007.ece"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "science",
+      "title": "ISRO year-end review lists EOS-05, NavIC restoration and Gaganyaan progress",
+      "source": "ISRO",
+      "url": "https://www.isro.gov.in/ISRO_EN/Achievements_of_Department_of_Space_2026.html"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "startups",
+      "title": "Tradomate raises $2.5 million in seed round led by Roots Ventures",
+      "source": "Entrackr",
+      "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "startups",
+      "title": "Indian startups raise $197.6 million this week, down 42% from previous week",
+      "source": "Entrackr",
+      "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767"
+    },
+    {
       "date": "2026-12-26",
       "section": "top",
       "title": "At least eight Assam workers killed in Meghalaya rat-hole coal mine blast",
