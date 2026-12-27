@@ -1,6 +1,118 @@
 {
   "stories": [
     {
+      "date": "2026-12-28",
+      "section": "top",
+      "title": "Hasina reaches Kolkata, plans to cross into Bangladesh at Benapole on Monday",
+      "source": "India TV",
+      "url": "https://www.indiatvnews.com/news/india/sheikh-hasina-arrives-in-kolkata-will-leave-for-bangladesh-today-morning-top-developments-2026-12-27-1063002"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "top",
+      "title": "India sweep Sri Lanka 3-0 after 17-run win in third T20I in Pune",
+      "source": "ICC",
+      "url": "https://www.icc-cricket.com/news/sooryavanshi-iyer-star-as-india-complete-3-0-sweep"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "top",
+      "title": "MeitY working to back two Indian firms building 1-trillion-parameter AI models",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/we-are-working-to-support-at-least-two-players-to-build-one-trillion-parameter-ai-models-meity-secretary/article71861711.ece"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "top",
+      "title": "Chinakuri mine rescue enters 14th day as ECL pays ₹25 lakh to 10 families",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/national/chinakuri-coal-mine-blast-rescue-operation-enters-14th-day-in-bengal-20-still-feared-trapped/article71861299.ece"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "top",
+      "title": "Meghalaya CM orders action on coal mine blast as police form SIT",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-cm-directs-officials-to-identify-those-behind-coal-mine-blast-police-form-sit/article71861527.ece"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "top",
+      "title": "New bacterium found in Lonar Lake sediments could aid space and pollution research",
+      "source": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/science-technology/indian-researchers-discover-new-bacterium-in-maharashtras-lonar-lake-with-potential-for-space-science/"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "india",
+      "title": "RTI activist Shambhu Jha shot dead in Delhi's Dwarka",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/rti-activist-shot-dead-by-three-motorcycle-borne-men-in-delhis-dwarka/article71861789.ece"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "india",
+      "title": "Jammu-Srinagar national highway shut for third day after snow and landslides",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/hundreds-of-tourists-stranded-in-snowbound-areas-of-doda-district-were-rescued-while-several-families-were-evacuated-after-their-houses-were-damaged-due-to-incessant-rainfall-in-ramban-district/article71861426.ece"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "ai-tech",
+      "title": "India's AI data centre boom meets power, water and protest limits",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/asia/south-asia/indias-ai-data-centre-boom-hits-a-crossroads-as-officials-urge-states-to-weigh-costs"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "ai-tech",
+      "title": "Five chip units now in production, but India still has to build an industry",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Industry/chips-are-rolling-out-now-india-has-to-build-an-industry/article71855963.ece"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "sports",
+      "title": "Rishabh Pant opts out of Vijay Hazare Trophy to rest back before Australia series",
+      "source": "Rediff",
+      "url": "https://www.rediff.com/cricket/report/rishabh-pant-rests-from-vijay-hazare-trophy-to-prepare-for-australia-series/20261227.htm"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "sports",
+      "title": "Sai Sudharsan out of Vijay Hazare league games with back injury",
+      "source": "NDTV",
+      "url": "https://sports.ndtv.com/cricket/india-star-batter-suffers-big-injury-doubtful-for-border-gavaskar-trophy-12517308"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "science",
+      "title": "ICMR plans trials of low and ultra-low doses of patented cancer immunotherapies",
+      "source": "The Indian Express",
+      "url": "https://indianexpress.com/article/health-wellness/icmr-considers-trials-on-low-and-ultra-low-dose-patented-cancer-immunotherapy-drugs-to-cut-costs-11023094/"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "science",
+      "title": "Assam study traces how 25 villages treat hoolock gibbons as neighbours",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/study-outlines-why-25-village-assam-cluster-treats-endangered-apes-as-neighbours/article71862063.ece"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "startups",
+      "title": "Olectra Greentech bags ₹800 crore order for 700 electric buses for Bengaluru",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/industry/news/olectra-greentech-bags-800-cr-order-to-supply-700-electric-buses-to-bmtc-126122700222_1.html"
+    },
+    {
+      "date": "2026-12-28",
+      "section": "startups",
+      "title": "RBI clears CRED parent to buy out remaining 74.78% of Newtap Finance",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/companies/news/cred-to-take-100-control-of-newtap-finance-after-rbi-nod-what-does-it-mean-for-its-23-000-crore-lending-aum-11798372146987.html"
+    },
+    {
       "date": "2026-12-27",
       "section": "top",
       "title": "Avalanches and boulder strike kill at least eight in Kashmir and Ladakh",
