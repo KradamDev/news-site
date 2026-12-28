@@ -1,6 +1,146 @@
 {
   "stories": [
     {
+      "date": "2026-12-29",
+      "section": "top",
+      "title": "Bangladesh keeps border shut as Hasina's return bid ends at Petrapole",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "top",
+      "title": "Bodies of four soldiers recovered after Machil avalanche; Valley snow toll at 16",
+      "source": "PTI",
+      "url": "https://www.ptinews.com/story/national/bodies-of-four-soldiers-recovered-after-kashmir-avalanches-flight-ops-resume-at-srinagar-airport/4404101"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "top",
+      "title": "Parliament clears three GST amendment bills, decriminalising some offences",
+      "source": "News18",
+      "url": "https://www.news18.com/india/parliament-clears-gst-bills-geographical-indications-trade-marks-designs-tobacco-bills-2026-ws-l-10486799.html"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "top",
+      "title": "L&T's Vyoma.AI and NVIDIA plan gigawatt-scale AI factory in India",
+      "source": "L&T",
+      "url": "https://www.larsentoubro.com/pressreleases/2026/2026-12-28-lts-vyomaai-unveils-ltn-compute-ltn-with-nvidia"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "top",
+      "title": "Gaganyaan G1 orbital module clears environmental tests ahead of 2027 launch",
+      "source": "ISRO",
+      "url": "https://www.isro.gov.in/OrbitalModuleforG1.html"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "top",
+      "title": "Pranav V beats Praggnanandhaa to win World Rapid chess title at 20",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sport/world-rapid-chess-championship-pranav-crowned-champion/article71866364.ece"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "india",
+      "title": "Seven Naga civilians killed in ambush on vehicles in Manipur's Kamjong",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/manipur/nagas-gunned-down-in-manipur-kamjong-district/article71866301.ece"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "india",
+      "title": "Rajya Sabha passes Railways (Amendment) Bill amid Opposition walkout",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-railways-amendment-bill/article71866286.ece"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "india",
+      "title": "Bank gross NPA ratio falls to multi-decadal low of 1.5%, RBI report says",
+      "source": "RBI",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64263"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "ai-tech",
+      "title": "Indian AI startups fine-tuning global models could face fresh safety checks",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/indian-ai-startups-tweaking-global-models-could-face-fresh-safety-checks/articleshow/137116628.cms"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "ai-tech",
+      "title": "AI firms are not intermediaries, Vaishnaw says as India weighs new rules",
+      "source": "Mint",
+      "url": "https://www.livemint.com/ai/artificial-intelligence/ashwini-vaishnaw-generative-ai-service-providers-intermediaries-section-79-it-act-india-11798352357840.html"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "sports",
+      "title": "Punjab beat Odisha 1-0 to win senior women's hockey national championship",
+      "source": "Akashvani News",
+      "url": "https://newsonair.gov.in/punjab-win-16th-hockey-india-senior-women-national-championship-2026/"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "sports",
+      "title": "Aiswarya's saves help Kickstart hold East Bengal to goalless draw",
+      "source": "PTI",
+      "url": "https://www.rediff.com/sports/report/aiswaryas-heroics-help-kickstart-hold-east-bengal-in-iwl/20261228.htm"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "science",
+      "title": "Two SpaDeX follow-on missions approved for Chandrayaan-4 and space station",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/2-docking-missions-greenlit-to-test-key-tech-for-lunar-sample-return-space-station/articleshow/137119684.cms"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "science",
+      "title": "IISc finds enzyme that helps cells clear protein clumps linked to Parkinson's",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/education-today/news/story/iisc-researchers-discover-enzyme-that-may-help-clear-toxic-protein-clumps-linked-to-parkinsons-3070184-2026-12-28"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "science",
+      "title": "Jammu fossils point to a 300-gram relative of hippos from 47 million years ago",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/jammu-teeth-fossils-point-to-a-pocket-sized-relative-of-hippos/article71861487.ece"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "science",
+      "title": "Matsya submersible completes 504-metre uncrewed sea trials in Bay of Bengal",
+      "source": "PIB",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2355947&lang=2&reg=48"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "startups",
+      "title": "Defence-tech startup UNMANND raises $5 million in seed round led by Accel",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "startups",
+      "title": "Zouk raises ₹135 crore in Series C led by Tata Capital Growth Fund",
+      "source": "Indian Startup Times",
+      "url": "https://www.indianstartuptimes.com/investment/zouk-raises-%E2%82%B9135-crore-in-series-c-funding-led-by-tata-capital-growth-fund/"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "startups",
+      "title": "Uppercase raises ₹29.06 crore in ongoing Series B led by Equentis",
+      "source": "Entrackr",
+      "url": "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820"
+    },
+    {
       "date": "2026-12-28",
       "section": "top",
       "title": "Hasina reaches Kolkata, plans to cross into Bangladesh at Benapole on Monday",
