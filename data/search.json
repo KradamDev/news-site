@@ -1,6 +1,125 @@
 {
   "stories": [
     {
+      "date": "2026-12-30",
+      "section": "top",
+      "title": "Tamil Nadu declares all 38 districts drought-affected, announces ₹6,000 crore relief",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "top",
+      "title": "Indian seafarer killed in drone strike on vessel in Strait of Hormuz",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "top",
+      "title": "Snow toll rises to 24 in Kashmir and Ladakh as five more bodies are found in Gurez",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/chandigarh-news/snow-toll-reaches-19-in-kashmir-ladakh-driver-pulled-out-alive-after-4-days-101798547743943.html"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "top",
+      "title": "India leads in AI research output but trails China in generative AI inventions",
+      "source": "The Indian Express",
+      "url": "https://indianexpress.com/article/cities/bangalore/india-tops-ai-research-trails-china-genai-inventions-11025928/"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "top",
+      "title": "Praggnanandhaa beats defending champion Carlsen at World Blitz Championship",
+      "source": "Sportstar",
+      "url": "https://sportstar.thehindu.com/chess/world-blitz-championship-2026-praggnanandhaa-beats-carlsen-round-seven-results-score/article71869694.ece"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "top",
+      "title": "Possible call of Jerdon's Courser recorded in Andhra Pradesh after nearly two decades",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/technology-helps-detect-possible-jerdons-courser-call-after-nearly-two-decades/article71868955.ece"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "india",
+      "title": "Directors cannot be named in cheque-bounce cases without proof of their role, SC rules",
+      "source": "The Telegraph",
+      "url": "https://www.telegraphindia.com/india/sc-bars-routine-cheque-bounce-prosecution-of-directors-without-proof-of-their-role-prnt/cid/2196550"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "india",
+      "title": "SC orders accessible toilets in every school and quarterly reports on hygiene gaps",
+      "source": "SCC Online",
+      "url": "https://www.scconline.com/blog/post/2026/12/29/supreme-court-menstrual-hygiene-facilities-accessible-toilets-schools/"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "india",
+      "title": "Ten Bhopal Metro pillars to be rebuilt after alignment error, at an estimated ₹14 crore",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "ai-tech",
+      "title": "Industry raises feasibility concerns as MeitY weighs liability for AI fine-tuners",
+      "source": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/business/startup/industry-flags-feasibility-innovation-risks-as-meity-weighs-maker-level-liability-for-ai-fine-tuners-14112869.html"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "ai-tech",
+      "title": "Centre plans wider use of AI in government services in 2027, starting with 762 use cases",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/centre-plans-wider-use-of-ai-across-government-in-2027/articleshow/137120077.cms"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "sports",
+      "title": "Mumbai tops Vijay Hazare group after six-run win; Gujarat also advances",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sport/cricket/hazare-trophy-mumbai-takes-group-b-top-spot-after-squeaking-past-haryana-by-six-runs/article71869426.ece"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "sports",
+      "title": "Mohun Bagan appoints Petr Kratky as head coach after parting with Dilmperis",
+      "source": "Sportstar",
+      "url": "https://sportstar.thehindu.com/football/indian-football/mohun-bagan-new-coach-petr-kratky-sacks-panos-panagiotis-dilmperis-isl-2026-27-indian-super-league/article71867452.ece"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "science",
+      "title": "ISRO begins stacking PSLV for C63 mission; modified third stage still awaits test",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/isro-begins-stacking-pslv-but-modified-3rd-stage-awaits-test-tds-1-satellite-will-test-e-propulsion-quantum-key-distribution-navigation-tech/articleshow/137149311.cms"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "science",
+      "title": "Spinning-particle study offers clues to managing crowd flow and preventing stampedes",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/how-spinning-particles-can-help-prevent-stampedes-study/articleshow/137145586.cms"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "startups",
+      "title": "KleeNest raises $2.4 million seed round led by Harsh Mariwala family office",
+      "source": "Indian Startup News",
+      "url": "https://indianstartupnews.com/funding/scoop-confirmed-marico-founders-family-office-others-invest-24-million-in-homecare-brand-kleenest-12959605"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "startups",
+      "title": "Constl raises $60 million from 360 ONE Asset to expand AI-ready networks",
+      "source": "Evertiq",
+      "url": "https://evertiq.com/news/2026-12-29-constl-raises-60m-to-expand-ai-ready-network-infrastructure-in-india"
+    },
+    {
       "date": "2026-12-29",
       "section": "top",
       "title": "Bangladesh keeps border shut as Hasina's return bid ends at Petrapole",
