@@ -1,6 +1,139 @@
 {
   "stories": [
     {
+      "date": "2026-12-31",
+      "section": "top",
+      "title": "Tamil Nadu moves Supreme Court against Madras High Court order on Christian quota",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-moves-supreme-court-against-madras-hc-order-scrapping-bc-quota-for-christian-communities-converts/article71871883.ece"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "top",
+      "title": "Parliament adjourns sine die after one of its shortest winter sessions",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "top",
+      "title": "RBI asks banks to simulate cyberattacks to test their defences",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/exclusiveindia-asks-banks-to-simulate-cyberattacks-as-aipowered-threats-mount-sources-say-5107111"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "top",
+      "title": "Pavan Kapoor assumes charge as India's foreign secretary",
+      "source": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/pavan-kapoor-succeeds-vikram-misri-foreign-secretary-indian-foreign-service-11027269/"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "top",
+      "title": "South Africa Women beat India by 29 runs to level T20I series",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/sports/cricket/story/south-africa-women-beat-india-kapp-tryon-level-t20i-series-29-run-win-3071335-2026-12-30"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "top",
+      "title": "ISRO finalises design of reusable-rocket test vehicle LAT-01",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/isro-finalises-test-vehicle-design-launch-and-landing-site-for-reusable-rocket-vtvl-lat-1-3071439-2026-12-30"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "india",
+      "title": "Jio Financial Services reports cyber incident at Jio Payments Bank vendor system",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/jio-financial-services-reports-cyber-incident-at-payments-bank-unit/article71871925.ece"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "india",
+      "title": "Three more bodies recovered from avalanche-hit Minamarg in Ladakh, toll rises to 7",
+      "source": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/three-more-bodies-recovered-from-avalanche-hit-drass-in-ladakh-death-toll-101798637996246.html"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "india",
+      "title": "Samajwadi Party offers Congress fewer than 50 seats for Uttar Pradesh polls",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-assembly-elections-2027-samajwadi-party-congress-seat-sharing/article71871707.ece"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "ai-tech",
+      "title": "Government bars uploading of sensitive data to unapproved AI platforms",
+      "source": "Mint",
+      "url": "https://www.livemint.com/technology/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity-11798623855278.html"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "ai-tech",
+      "title": "Andhra Pradesh opens AI Living Labs with Nvidia H100 GPUs at ₹100 an hour",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/technology/news/story/andhra-pradesh-launches-ai-living-labs-offers-nvidia-h100-gpus-at-rs-100hr-3071428-2026-12-30"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "ai-tech",
+      "title": "Google brings Connected Apps to AI Mode and Gemini app in India",
+      "source": "Deccan Herald",
+      "url": "https://www.deccanherald.com/technology/artificial-intelligence/google-brings-connected-apps-feature-to-ai-mode-in-search-gemini-app-in-india-4272633"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "sports",
+      "title": "Harmanpreet Singh to captain Soorma Hockey Club in Hockey India League 2027",
+      "source": "IANS",
+      "url": "https://ianslive.in/hil-harmanpreet-to-lead-mens-team-savita-and-neha-named-womens-co-captains-of-soorma-hockey-club--20261230150049"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "sports",
+      "title": "Tamil Nadu CM Vijay awards ₹30 lakh each to state basketball champions",
+      "source": "Sportstar",
+      "url": "https://sportstar.thehindu.com/other-sports/indian-sports-wrap-today-december-30-wednesday-sports-major-news-highlights-latest/article71872760.ece"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "science",
+      "title": "ISRO plans 14 launches in 2027, Jitendra Singh tells Lok Sabha",
+      "source": "PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356949&lang=2&reg=48"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "science",
+      "title": "CSIR-NIIST develops aluminium-magnesium-scandium alloy for aerospace use",
+      "source": "CSIR",
+      "url": "http://www.csir.res.in/en/csir-science-stories/light-metal-heavy-impact-al-mg-sc-alloy-revolution-csir-niist"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "startups",
+      "title": "Indian startup funding flat at $12.9 billion in 2026 as AI overtakes fintech",
+      "source": "Entrackr",
+      "url": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "startups",
+      "title": "AltM raises ₹100 crore in Series A led by Rainmatter and Mela Ventures",
+      "source": "Deal Announcements",
+      "url": "https://dealannouncements.com/articles/altm-closes-inr1-billion-series-a-led-by-rainmatter-and-mela-ventures"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "startups",
+      "title": "AI infrastructure startup Dvar AI set to raise $6 million in pre-seed round",
+      "source": "Entrackr",
+      "url": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614"
+    },
+    {
       "date": "2026-12-30",
       "section": "top",
       "title": "Tamil Nadu declares all 38 districts drought-affected, announces ₹6,000 crore relief",
