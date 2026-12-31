@@ -1,6 +1,111 @@
 {
   "stories": [
     {
+      "date": "2027-01-01",
+      "section": "top",
+      "title": "At least 31 dead after avalanches bury Gund Gul Sheikh village in Kashmir's Bandipora",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "top",
+      "title": "Centre constitutes Delimitation Commission, Justice Satish Chandra Sharma to chair it",
+      "source": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "top",
+      "title": "Tamil Nadu announces 12-month moratorium on farm loan repayment after drought",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-drought-relief-package-farmers-to-get-12-month-moratorium-on-agricultural-loan-repayment/article71875420.ece"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "top",
+      "title": "India's men's and women's teams qualify directly for cricket at Los Angeles 2028 Olympics",
+      "source": "ICC",
+      "url": "https://www.icc-cricket.com/media-releases/five-men-s-teams-confirm-qualification-to-la28-team-usa-secures-spot"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "top",
+      "title": "ISRO chief says Gaganyaan crewed mission set for end-2028, uncrewed flight in early 2027",
+      "source": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/odisha/2026/Dec/31/gaganyaan-crewed-mission-set-for-end-of-2028-first-uncrewed-flight-targeted-for-q1-2027-isro-chief"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "top",
+      "title": "ProcMart raises ₹50 crore in equity and debt from Fundamentum and Alteria Capital",
+      "source": "Entrackr",
+      "url": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "india",
+      "title": "BJP declared ₹2,414 crore in donations in 2025-26, over 18 times Congress's ₹130.69 crore",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bjp-donations-at-2414-crore-in-2025-26-over-18-times-those-of-congress/article71876086.ece"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "india",
+      "title": "Madurai Central Prison riot: two inmates shot as police open fire for second day",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/fresh-rioting-inside-madurai-central-prison-two-prisoners-injured-as-police-open-fire/article71876362.ece"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "ai-tech",
+      "title": "110 chip design start-ups and MSMEs supported under semiconductor incentive scheme",
+      "source": "The Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/110-chip-design-start-ups-msmes-receive-support-under-semiconductor-incentive-scheme-govt/article71875255.ece"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "ai-tech",
+      "title": "West Bengal and IIT Kharagpur launch Bengal Innovates to back up to 10 AI start-ups",
+      "source": "CIOL",
+      "url": "https://www.ciol.com/startups/iit-kharagpur-west-bengal-bengal-innovates-ai-startups-12970178"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "sports",
+      "title": "Zimbabwe arrive in Kolkata for three-match ODI series against India starting January 3",
+      "source": "PTI",
+      "url": "https://www.news18.com/agency-feeds/zimbabwe-cricket-team-arrives-for-odi-series-against-india-10490049.html"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "sports",
+      "title": "Hockey India League to be held in Punjab for the first time, in Mohali from January 3",
+      "source": "PTI",
+      "url": "https://www.rediff.com/sports/report/harmanpreet-punjab-proud-to-host-hockey-india-league/20261231.htm"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "science",
+      "title": "Shashi Tharoor questions ISRO over staff exits and its launch record in 2026",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/shashi-tharoor-isro-launches-scientist-exits-vacancies-3072425-2026-12-31"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "science",
+      "title": "Proposal for 500 more scientific and technical posts in ISRO under review, Parliament told",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/new-year-could-see-nod-for-500-new-st-posts-in-isro/articleshow/137179977.cms"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "startups",
+      "title": "December startup funding at $828 million, down 17% from a year earlier, Tracxn data show",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/tech/startups/ettech-deals-digest-navi-constl-lead-december-funding-at-828-million-down-17-on-year/articleshow/137205784.cms"
+    },
+    {
       "date": "2026-12-31",
       "section": "top",
       "title": "Tamil Nadu moves Supreme Court against Madras High Court order on Christian quota",
