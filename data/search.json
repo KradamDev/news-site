@@ -1,6 +1,90 @@
 {
   "stories": [
     {
+      "date": "2027-01-02",
+      "section": "top",
+      "title": "Gurez avalanche toll rises to 72 as rescue teams reach cut-off villages on foot",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-in-gurez-rescue-operations-gund-gul-sheikh-village-january-1-2027/article71879022.ece"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "top",
+      "title": "Delimitation Commission begins work, asks Speakers to nominate associate members",
+      "source": "PIB",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358272&lang=2&reg=48"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "top",
+      "title": "India and Pakistan exchange lists of nuclear installations for the 36th year",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/india-pakistan-exchange-list-of-nuclear-installations/article71879648.ece"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "top",
+      "title": "Five cheetah cubs born at Kuno on New Year's Day; India's cheetah population reaches 68",
+      "source": "India Today",
+      "url": "https://www.indiatoday.in/science/story/project-cheetah-veera-five-cubs-kuno-india-cheetah-population-68-madhya-pradesh-3073375-2027-01-01"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "top",
+      "title": "Sports Ministry calls IPL franchises for January 13 meeting on funding hockey, kabaddi",
+      "source": "Mint",
+      "url": "https://www.livemint.com/sports/news/ipl-team-owners-fund-hockey-and-kabaddi-sports-ministry-calls-all-franchises-for-january-13-meeting-11798819120936.html"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "india",
+      "title": "Government brings 255 iron and steel units under carbon credit trading scheme",
+      "source": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/india-binding-carbon-targets-255-steel-plants-ccts-11029538/"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "india",
+      "title": "New RBI rules take effect, with one-time payout for low-value cyber fraud",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "india",
+      "title": "Bangladesh PM Tarique Rahman calls for reset in ties with India in New Year message",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "ai-tech",
+      "title": "Vaishnaw says India's own mobile brand and Assam chip plant are due in 2027",
+      "source": "Deccan Herald",
+      "url": "https://www.deccanherald.com/technology/india-to-unveil-its-own-mobile-brand-and-mega-chip-plant-by-2027-vaishnaw-flags-ai-cyber-risks-4274581"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "sports",
+      "title": "India begin ODI preparations at Eden Gardens under stand-in coach VVS Laxman",
+      "source": "Deccan Herald",
+      "url": "https://www.deccanherald.com/sports/cricket/new-year-same-intensity-for-india-4274850"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "science",
+      "title": "ISRO invites proposals for third cycle of XPoSat observations",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "startups",
+      "title": "Zepto raises ₹444 crore from 10 investors in first tranche of pre-IPO placement",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/companies/news/zepto-raises-444-cr-from-investors-in-first-tranche-of-pre-ipo-placement-127010100398_1.html"
+    },
+    {
       "date": "2027-01-01",
       "section": "top",
       "title": "At least 31 dead after avalanches bury Gund Gul Sheikh village in Kashmir's Bandipora",
